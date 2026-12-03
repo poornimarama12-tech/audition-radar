@@ -1,26 +1,6 @@
 {
- "generated": "2026-12-02T16:33:45.045268+05:30",
+ "generated": "2026-12-03T20:42:58.808387+05:30",
  "scans": [
-  {
-   "time": "2026-11-01T18:50:01.439011+05:30",
-   "sources": {
-    "instagram": {
-     "ok": true,
-     "count": 10
-    },
-    "hashtags": {
-     "ok": true,
-     "count": 30
-    },
-    "search": {
-     "ok": true,
-     "count": 0
-    }
-   },
-   "new": 3,
-   "emailed": true,
-   "health": "ok"
-  },
   {
    "time": "2026-11-02T19:09:03.136278+05:30",
    "sources": {
@@ -600,9 +580,343 @@
    "new": 9,
    "emailed": true,
    "health": "ok"
+  },
+  {
+   "time": "2026-12-03T20:42:58.808387+05:30",
+   "sources": {
+    "instagram": {
+     "ok": true,
+     "count": 17
+    },
+    "hashtags": {
+     "ok": true,
+     "count": 50
+    },
+    "search": {
+     "ok": true,
+     "count": 0
+    }
+   },
+   "new": 13,
+   "emailed": true,
+   "health": "ok"
   }
  ],
  "opps": [
+  {
+   "id": "d5eb82a80bed",
+   "title": "New release alert!!! Speed dating Episode 2 out now with @slikk.club 👩‍❤️‍👨 Cast : Arun , ",
+   "text": "New release alert!!!\nSpeed dating Episode 2 out now with @slikk.club 👩‍❤️‍👨\n\nCast : Arun , Kruti\nBrand @slikk.club \n\n#actor #quickcommerce #adfilm #actress #castingdirector\nMen\n\noli?",
+   "urls": [
+    "https://www.instagram.com/p/DgcrhKaSAcN/"
+   ],
+   "sources": [
+    "instagram:indriyaproductions"
+   ],
+   "published": "2026-12-02T13:41:00.000Z",
+   "poster": "posters/d5eb82a80bed.jpg",
+   "first_seen": "2026-12-03T20:42:58.808387+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
+   "class": "REJECTED",
+   "reason": "No child requirement found",
+   "info": {
+    "deadline": null
+   },
+   "contact": null,
+   "notified_class": null,
+   "scans": 1
+  },
+  {
+   "id": "33f038ef780d",
+   "title": "👶✨ OPEN CASTING CALL — BABIES & TODDLERS WANTED IN LAS VEGAS! 🎬 Do you have a little one w",
+   "text": "👶✨ OPEN CASTING CALL — BABIES & TODDLERS WANTED IN LAS VEGAS! 🎬\n\nDo you have a little one who loves being in front of the camera? An exciting children's modeling opportunity is holding an open casting call in Las Vegas, Nevada, looking for babies and toddlers to be considered for an upcoming campaign!\n\nBABIES & TODDLERS AGES 0–3½ WANTED! 🌟\n\n👶 Talent: Babies and Toddlers\n🎂 Age Range: 0–3½ years old\n📍 Location: Las Vegas, Nevada\n🚶 Walk-ins: Welcome\n\nParents and guardians are invited to bring their little ones to the open casting. This is a wonderful opportunity for young children to be considered for a fun modeling campaign!\n\nDon't miss the chance to introduce your little one to the world of modeling! 📸✨\n\nApply now at 👉 www.projectcasting.com/jobs\n\n👇 Comment “INTERESTED” for the casting details, and TAG or SHARE this with a parent in Las Vegas whose little one would love this opportunity!\n\n#ProjectCasting #LasVegasCasting #NevadaCasting #BabyCasting #ToddlerCasting #KidsModeling #ChildModeling #OpenCastingCall #BabyModels #CastingCall\nCASTING CALL\nMAJOR BABY\nCLOTHING BRAND\nOPEN CASTING CALL",
+   "urls": [
+    "https://www.instagram.com/p/DgdvTdYGG3N/"
+   ],
+   "sources": [
+    "hashtag:#tag"
+   ],
+   "published": "2026-12-02T23:30:48.000Z",
+   "poster": "posters/33f038ef780d.jpg",
+   "first_seen": "2026-12-03T20:42:58.808387+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
+   "class": "NEEDS REVIEW",
+   "reason": "Possibly relevant but location unclear",
+   "info": {
+    "deadline": null,
+    "gender": "any",
+    "location": null,
+    "type": "campaign"
+   },
+   "contact": null,
+   "notified_class": "NEEDS REVIEW",
+   "scans": 1
+  },
+  {
+   "id": "3b5bbb16fe0e",
+   "title": "Casting call for Malayalam movie See disclaimer",
+   "text": "Casting call for Malayalam movie \n\nSee disclaimer\nലേയാ സി സി, നിളയില്‍\n\nപണ്‍കുട്ടികളെ\n6 ആധ്ധ്യമുങ്\n\nSe\n\\__(Good Look & modern )\n\n' (© WhatsApp: 80866 35853 )\n\nവിളിക്കരുത്‌ - മെസ്സേജ്‌ മാത്രം അയക്കുക.",
+   "urls": [
+    "https://www.instagram.com/p/Dges-6Pyex5/"
+   ],
+   "sources": [
+    "hashtag:#tag"
+   ],
+   "published": "2026-12-03T08:29:50.000Z",
+   "poster": "posters/3b5bbb16fe0e.jpg",
+   "first_seen": "2026-12-03T20:42:58.808387+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
+   "class": "NEEDS REVIEW",
+   "reason": "Possibly relevant but age unclear, location unclear, gender unclear",
+   "info": {
+    "deadline": null,
+    "gender": "unknown",
+    "location": null,
+    "type": "movie"
+   },
+   "contact": "80866 35853",
+   "notified_class": "NEEDS REVIEW",
+   "scans": 1
+  },
+  {
+   "id": "a57eddb4e982",
+   "title": "#textileshoot #femalemodels #malemodels #kidsmodels #dubaimodels Join Cmofficial for exclu",
+   "text": "#textileshoot #femalemodels #malemodels #kidsmodels #dubaimodels\n\nJoin Cmofficial for exclusive casting calls\nten Date 0\nടൂ കി Once artist select ॥\ngive dates\n\nARTISTS REQUIRED\n\nAll Models + Character & Dialogue Artists\nOld Men & Ladies - 2 Pairs\n\nAge : 50 to 60 ARTIST PREFERENCE\nMiddle-Aged Men & Ladies - 4 Pairs ത\nAge : 40 to 50 ഴി ഡു vA\n\nYoung Men & Ladies - 3 Pairs J Character & Dialogue Delivery\n\nAge : 25 to 35\n\nartists\nYoung Modern 610 - 4 Nos Sf Must be interested in\nAge : 20 to 28 പ continuous shoots\n\nYoung Modern Boys - 4 Nos %\nAge : 25 to 30 a\nf Good model presence + ‘\n\nKids (Boys & Girls)’ = traditional looks.\n\nAge: 510 15\n\n5 =\n\nHome Maid (Male & Female) - 5 as eee\nAge : 30 to 45 j any,\n\n൭൫൭൭൭39൭\n\n| _ Whatsapp 8848936347",
+   "urls": [
+    "https://www.instagram.com/p/DgdKym1vnVM/"
+   ],
+   "sources": [
+    "hashtag:#tag"
+   ],
+   "published": "2026-12-02T18:11:39.000Z",
+   "poster": "posters/a57eddb4e982.jpg",
+   "first_seen": "2026-12-03T20:42:58.808387+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
+   "class": "NEEDS REVIEW",
+   "reason": "Kid role mentioned but stated ages may not fit",
+   "info": {
+    "deadline": null
+   },
+   "contact": "8848936347",
+   "notified_class": "NEEDS REVIEW",
+   "scans": 1
+  },
+  {
+   "id": "5d6052c198fc",
+   "title": "#keralacastingcalls #keralaactors #malayaliactor #castingcall #advertising",
+   "text": "#keralacastingcalls #keralaactors #malayaliactor #castingcall #advertising\nന്ത്‌. DY”) ആള്‌ \"Tr\nSTXRDUST\n\nCASTING\n\nFOR A «\nNATIONAL BRAND\n\nMAIN CAST FEATURED CHARACTERS\n\nSuresh - Male, 45 years e Velichappadu - Male, 35-55 years\n2 e Fisherman - Male, 35-55 years\n¢ Politician - Male, 40-60 years\n൭ Kid - Boy/Girl, 7-10 years e Plumber - Male, 30-50 years\ne Neighbour Couple - Male & Female, 40-55 years\n\ne Wife - Female, 35-45 years\n\nരര 9645192099 | © stardustcastingcall@gmail.com |",
+   "urls": [
+    "https://www.instagram.com/p/DgdBX8nKjEx/"
+   ],
+   "sources": [
+    "hashtag:#tag"
+   ],
+   "published": "2026-12-02T16:49:22.000Z",
+   "poster": "posters/5d6052c198fc.jpg",
+   "first_seen": "2026-12-03T20:42:58.808387+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
+   "class": "NEEDS REVIEW",
+   "reason": "Kid role mentioned but stated ages may not fit",
+   "info": {
+    "deadline": null
+   },
+   "contact": "9645192099, stardustcastingcall@gmail.com",
+   "notified_class": "NEEDS REVIEW",
+   "scans": 1
+  },
+  {
+   "id": "7060ce57309c",
+   "title": "ഒരു വലിയ സ്വപ്നത്തിലേക്കുള്ള ചെറിയ ചുവടുവെപ്പ് 🎬❤️ Malyalam Romantic Movie Casting Call..✨",
+   "text": "ഒരു വലിയ സ്വപ്നത്തിലേക്കുള്ള ചെറിയ ചുവടുവെപ്പ് 🎬❤️\nMalyalam Romantic Movie Casting Call..✨\n.\nActing ഇഷ്ടമുള്ളവർക്ക് ഇതാ ഒരു അവസരം! Details വീഡിയോയിലുണ്ട്. അർഹരായവരിലേക്ക് എത്തിക്കൂ 🙏🌱\n.\nWhatsApp: 9947917188\nLast Date: 15.12.2026\n.\nFollow @renjo_johnny for more updates ❤️\n#NadanVibes #RenjoJohnny #CastingCall #MalayalamCinema #ActingAudition ReelsKerala NewMovie DreamBig Mollywood\nര fayalam\nf Rail\n\nArtists (Male) 22055 ‘Acting.\nArtists (Female): 17 to 50 ‘Dreams\n\nlere is your\n1016 Hance",
+   "urls": [
+    "https://www.instagram.com/p/DgZngAzoQPu/"
+   ],
+   "sources": [
+    "hashtag:#tag"
+   ],
+   "published": "2026-12-01T09:06:52.000Z",
+   "poster": "posters/7060ce57309c.jpg",
+   "first_seen": "2026-12-03T20:42:58.808387+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
+   "class": "REJECTED",
+   "reason": "No child requirement found",
+   "info": {
+    "deadline": "2026-12-15"
+   },
+   "contact": "9947917188",
+   "notified_class": null,
+   "scans": 1
+  },
+  {
+   "id": "d024bd5a9695",
+   "title": "Casting call for short film See disclaimer",
+   "text": "Casting call for short film \n\nSee disclaimer\nAy\n\n“MADE IN”\n\n€\nCc\n\nROLES\nREQUIRED\n\ne\ncs\n\n&\n\n30-80 YEARS.\nFEMALE 50-98 YEARS\n\nG\nL\n\nFRESHERS &\nEXPERIENCED ACTORS,\nWELCOME\n\n‘Bux PRODUCTIONS INTERNATIONAL KOCH\n\n©\n\nലി യി\n\nളു oa",
+   "urls": [
+    "https://www.instagram.com/p/Dgaeuy4N-XK/"
+   ],
+   "sources": [
+    "hashtag:#tag"
+   ],
+   "published": "2026-12-01T17:08:20.000Z",
+   "poster": "posters/d024bd5a9695.jpg",
+   "first_seen": "2026-12-03T20:42:58.808387+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
+   "class": "REJECTED",
+   "reason": "Age requirement does not fit",
+   "info": {
+    "deadline": null
+   },
+   "contact": null,
+   "notified_class": null,
+   "scans": 1
+  },
+  {
+   "id": "d254fb03d393",
+   "title": "⭐ ACTORY CLUB ⭐ Casting & Artist Coordination 🎬 NEW MOVIE SHOOT – UPDATES 📍 Location: Fort",
+   "text": "⭐ ACTORY CLUB ⭐\nCasting & Artist Coordination\n\n🎬 NEW MOVIE SHOOT – UPDATES\n\n📍 Location: Fort Kochi, Ernakulam\n📅 Shoot Starts: December 10 onwards\n⏳ Duration: 4–6 Days (Continuous Shoot)\n\n🏨 Stay NOT Provided\n\n✨ LOOK REQUIREMENT\nNorth Indian / Gujarati Look\n<bold>Fair Look Mandatory</bold>\n\nARTISTS REQUIRED:\nGents | Ladies | Girls | Boys | Kids\n\nഈ ദിവസങ്ങളിൽ അവൈലബിൾ ആയിട്ടുള്ള അനുയോജ്യമായ ആർട്ടിസ്റ്റുകൾ വാട്സാപ്പ് ചെയ്യുക.\n\n📲 WHATSAPP: 9526353437\n\nPlease share:\n\n- Latest Photos\n- Name\n- Age\n- Place\n\nC/of Sujith Manav – ACTORY CLUB\n\nSujith Manav\nCasting Coordinator & Founder of ACTORY CLUB\nBULLE\nQ Location\nDecet ber 109 Oe Kochi\non ‘Ernakulam:\n\nകം | RR Stay Not Provided\n\nNorth Indian or\n“Gujarati Lo 2. 2 2\nCartoon aD 2\n\nതാം\n\nനം foe\nനെ | name | CD Awe | @ ace\n* a Sylow és",
+   "urls": [
+    "https://www.instagram.com/p/DgXMp8uhMHa/"
+   ],
+   "sources": [
+    "hashtag:#tag"
+   ],
+   "published": "2026-11-30T10:32:49.000Z",
+   "poster": "posters/d254fb03d393.jpg",
+   "first_seen": "2026-12-03T20:42:58.808387+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
+   "class": "NEEDS REVIEW",
+   "reason": "Possibly relevant but age unclear",
+   "info": {
+    "deadline": "2026-12-10",
+    "gender": "female",
+    "location": "kochi",
+    "type": "movie"
+   },
+   "contact": "9526353437",
+   "notified_class": "NEEDS REVIEW",
+   "scans": 1
+  },
+  {
+   "id": "7244fd246d48",
+   "title": "We’re looking for talented young kids for an exciting upcoming commercial! BOYS |14 -16YEA",
+   "text": "We’re looking for talented young kids for an exciting upcoming commercial!\n\n BOYS |14 -16YEARS\n📍 Mumbai-based actors only\n prep\n\n📩 Interested parents can share their child’s profile at 8668801818\n©\n\nCASTING CALL\n\nWe're looking for young male kids\nfor a Feature Film\n\nBOYS | 14 -16YEARS\n? Mumbai-based actors only\nprep\n\n0 Interested parents can share\ntheir child’s profile at 8668801818",
+   "urls": [
+    "https://www.instagram.com/p/Dge4fMYgB4H/"
+   ],
+   "sources": [
+    "hashtag:#tag"
+   ],
+   "published": "2026-12-03T10:10:07.000Z",
+   "poster": "posters/7244fd246d48.jpg",
+   "first_seen": "2026-12-03T20:42:58.808387+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
+   "class": "NEEDS REVIEW",
+   "reason": "Kid role mentioned but stated ages may not fit",
+   "info": {
+    "deadline": null
+   },
+   "contact": "8668801818",
+   "notified_class": "NEEDS REVIEW",
+   "scans": 1
+  },
+  {
+   "id": "f13ac5accc1a",
+   "title": "🎬 EVERY GREAT STORY BEGINS WITH A LITTLE DREAMER. We’re looking for talented young boys an",
+   "text": "🎬 EVERY GREAT STORY BEGINS WITH A LITTLE DREAMER.\n\nWe’re looking for talented young boys and girls (10–12 years) for lead roles in our upcoming Telugu feature film.\n\nThink your child belongs on the big screen? This is their chance! ❤️\n\n📩 casting.loukya@gmail.com\n📞 +91 76748 03299\n\nTag a little star or a star parent! 🌟\n\n#CastingCall #ChildArtists #TeluguCinema\nFROM THE MAKERS OF\nര്യ Sob aed ഹതി\n\n’\n\nAwe EE AT URE BD eM\n\nCASTING\nCALL\n\nപ CHILD ARTIST FOR /\nSs LEAD ROLES fe\n\nS\\\n\nLanguage: Telugu\n\nia kre (ooking te\nWe ഷിമ്മി z 10 - 12 yrs\nGouge (Boy & Girl)\n\n22. a Es\nAge: Height: Timeline:\n40? 47” നാ\n\nRecent clear photograph Contact:\n30-second self-introduction video ij\n(in Telugu) Gq +91 76748 03299\n\n1-minute audition clip\nPrevious work links (if available)\n\n& casting.loukya@gmail.com\n\nVA OB",
+   "urls": [
+    "https://www.instagram.com/p/DgezfKmOK-e/"
+   ],
+   "sources": [
+    "hashtag:#tag"
+   ],
+   "published": "2026-12-03T09:31:06.000Z",
+   "poster": "posters/f13ac5accc1a.jpg",
+   "first_seen": "2026-12-03T20:42:58.808387+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
+   "class": "NEEDS REVIEW",
+   "reason": "Kid role mentioned but stated ages may not fit",
+   "info": {
+    "deadline": null
+   },
+   "contact": "casting.loukya@gmail.com, +91 76748 03299",
+   "notified_class": "NEEDS REVIEW",
+   "scans": 1
+  },
+  {
+   "id": "c024b5d699e5",
+   "title": "New huge project for Nike! ⁠ Comment “CASTING” below, and we’ll send you a link to registe",
+   "text": "New huge project for Nike! ⁠\nComment “CASTING” below, and we’ll send you a link to register on KidsCasting.com 🤩\nA\n\nCHILD MODELS WANTED FOR\n\nNIKE\n\nCAMPAIGN",
+   "urls": [
+    "https://www.instagram.com/p/Dgd-BQxgcnY/"
+   ],
+   "sources": [
+    "hashtag:#tag"
+   ],
+   "published": "2026-12-03T01:42:05.000Z",
+   "poster": "posters/c024b5d699e5.jpg",
+   "first_seen": "2026-12-03T20:42:58.808387+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
+   "class": "NEEDS REVIEW",
+   "reason": "Possibly relevant but age unclear, location unclear",
+   "info": {
+    "deadline": null,
+    "gender": "any",
+    "location": null,
+    "type": "campaign"
+   },
+   "contact": null,
+   "notified_class": "NEEDS REVIEW",
+   "scans": 1
+  },
+  {
+   "id": "157789e74c9c",
+   "title": "Casting kids (ages 1–12) for a creative, high-energy \"Color Theory\" photoshoot on Friday, ",
+   "text": "Casting kids (ages 1–12) for a creative, high-energy \"Color Theory\" photoshoot on Friday, December 11th at 4 PM. No modeling experience is needed—just vibrant personalities, bold expressions, and a love for color. Parents/guardians must accompany all minors, and spots are limited. Tag a parent who’d love this or drop a \"🎨\" below, then send a DM with your child's age, a casual snapshot, and a quick intro to apply.  #ColorTheory #KidsPhotoshoot #KidsModeling\nDS WANTED\n\nFOR A “COLOR THEORY” CREATIVE PHOTOSHOOT\n\nA PLAYFUL, HIGH-ENERGY EXPLORATION OF COLOR, LIGHT & EXPRESSION\n\n(LOOKING FOR EXPRESSIVE KIDS}/AGES 4 TO 12'={NO EXPERIENCE NEEDED\n\nAN ARTISTIC EXPLORATION OF VIBRANT COLOR, STYLE & FUN\n\n[WHEN: FRIDAY, DECEMBER 11 ATA'PM]\n\nIF INTERESTED, SEND A DM ON SOCIAL MEDIA TO APPLY\nINCLUDE A CASUAL SNAPSHOT, CHILD'S AGE & BRIEF INTRO\nPARENTS/GUARDIANS MUST ACCOMPANY ALL MINORS\n\nLIMITED SPOTS AVAILABLE * ALL WARDROBE & COLOR DETAILS PROVIDED UPON BOOKING",
+   "urls": [
+    "https://www.instagram.com/p/Dgd1k6vua_6/"
+   ],
+   "sources": [
+    "hashtag:#tag"
+   ],
+   "published": "2026-12-03T00:25:30.000Z",
+   "poster": "posters/157789e74c9c.jpg",
+   "first_seen": "2026-12-03T20:42:58.808387+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
+   "class": "NEEDS REVIEW",
+   "reason": "Possibly relevant but location unclear",
+   "info": {
+    "deadline": "2026-12-11",
+    "gender": "any",
+    "location": null,
+    "type": "modeling"
+   },
+   "contact": null,
+   "notified_class": "NEEDS REVIEW",
+   "scans": 1
+  },
+  {
+   "id": "2db2652fb6b8",
+   "title": "💎 Be the Face Behind the Sparkle! Got the look to make every frame shine? ✨ Filmworks is c",
+   "text": "💎 Be the Face Behind the Sparkle!\n\nGot the look to make every frame shine? ✨ Filmworks is casting male and female models, kids and senior artists for an upcoming Jewellery Ad Shoot in Chennai!\n\n🎬 Roles & Age Requirements:\n* Female Artist: 14–16 years\n* Male & Female Models: 24–27 years\n* Senior Artists: 60–65 years\n* Male & Female Kids: 8–10 years\n* Male & Female Artists: 8–45 years\n\n📍 Location: Chennai\nOnly shortlisted talents will be called for the shoot.\n\n📞 Call: +91 8064522192\n💬 WhatsApp: Text Only\n🕙 Support Hours: 10 AM – 6 PM\n\n🌐 Apply now: www.filmworks.in\n\n#JewelleryAdShoot #JewelleryCasting #ChennaiCasting #ModelsRequired #JewelleryCampaign #CastingCallChennai #ModelAuditions #Filmworks\n4188\n\nCASTING\nCALL\n\n(FW26-136)\n\nMALE & FEMALE MODELS FOR A JEWELLERY AD SHOOT\n\nWe're looking for male and female models for various roles\nin an upcoming jewellery ad shoot\n\nAPPLICANT REQUIREMENTS\nFEMALE ARTIST | MALE & FEMALE MODELS SENIOR ARTISTS\n\n14-16 AGE 24-27 AGE 60-65 AGE\n\nMALE & FEMALE KIDS = MALE & FEMALE ARTISTS\n\n8-10 AGE 8-45 AGE\n\nOnly shortlisted talents will be called for the shoot\nLOCATION: Chennai\n\nFOR MORE CASTING ENQUIRIES\n& Call: +91 8064522192 | © WhatsApp: Text Only\nSupport Hours: 10:00 AM - 6:00 PM\n\nAPPLICATIONS ACCEPTED ONLY THROUGH\nWWW.FILMWORKS.IN\n\nvailable on the GETITON ന)\n%: App Store Google Play ൫ Wnatsapp crane!",
+   "urls": [
+    "https://www.instagram.com/p/DgcWQpuILkf/"
+   ],
+   "sources": [
+    "hashtag:#tag"
+   ],
+   "published": "2026-12-02T10:32:38.000Z",
+   "poster": "posters/2db2652fb6b8.jpg",
+   "first_seen": "2026-12-03T20:42:58.808387+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
+   "class": "NEEDS REVIEW",
+   "reason": "Kid role mentioned but stated ages may not fit",
+   "info": {
+    "deadline": null
+   },
+   "contact": "+91 8064522192",
+   "notified_class": "NEEDS REVIEW",
+   "scans": 1
+  },
   {
    "id": "fe77c31bfb50",
    "title": "CASTING CALL | KERALA 🇮🇳 LUKMANCE Model Management is looking for fresh and experienced fe",
@@ -616,7 +930,7 @@
    "published": "2026-12-01T17:11:47.000Z",
    "poster": "posters/fe77c31bfb50.jpg",
    "first_seen": "2026-12-02T16:33:45.045268+05:30",
-   "last_seen": "2026-12-02T16:33:45.045268+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
    "class": "REJECTED",
    "reason": "No child requirement found",
    "info": {
@@ -624,7 +938,7 @@
    },
    "contact": "9995433307",
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   {
    "id": "bc191e43b38f",
@@ -639,7 +953,7 @@
    "published": "2026-12-01T11:47:44.000Z",
    "poster": "posters/bc191e43b38f.jpg",
    "first_seen": "2026-12-02T16:33:45.045268+05:30",
-   "last_seen": "2026-12-02T16:33:45.045268+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
    "class": "REJECTED",
    "reason": "Promotional/class ('workshop')",
    "info": {
@@ -647,7 +961,7 @@
    },
    "contact": null,
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   {
    "id": "c2ed945d2034",
@@ -662,13 +976,13 @@
    "published": "2026-12-01T04:57:22.000Z",
    "poster": "posters/c2ed945d2034.jpg",
    "first_seen": "2026-12-02T16:33:45.045268+05:30",
-   "last_seen": "2026-12-02T16:33:45.045268+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
    "class": "REJECTED",
    "reason": "No casting/audition signal in text",
    "info": {},
    "contact": null,
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   {
    "id": "1de5da98db49",
@@ -683,7 +997,7 @@
    "published": "2026-12-01T08:47:03.000Z",
    "poster": "posters/1de5da98db49.jpg",
    "first_seen": "2026-12-02T16:33:45.045268+05:30",
-   "last_seen": "2026-12-02T16:33:45.045268+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
    "class": "REJECTED",
    "reason": "Age requirement does not fit",
    "info": {
@@ -691,7 +1005,7 @@
    },
    "contact": null,
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   {
    "id": "b2bcb5f4a865",
@@ -706,7 +1020,7 @@
    "published": "2026-12-01T16:46:47.000Z",
    "poster": "posters/b2bcb5f4a865.jpg",
    "first_seen": "2026-12-02T16:33:45.045268+05:30",
-   "last_seen": "2026-12-02T16:33:45.045268+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
    "class": "REJECTED",
    "reason": "Age requirement does not fit",
    "info": {
@@ -714,7 +1028,7 @@
    },
    "contact": "mollywoodtalent@gmail.com, 8156875370, 97467 99919",
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   {
    "id": "7491d63e41ec",
@@ -729,7 +1043,7 @@
    "published": "2026-12-01T12:46:13.000Z",
    "poster": "posters/7491d63e41ec.jpg",
    "first_seen": "2026-12-02T16:33:45.045268+05:30",
-   "last_seen": "2026-12-02T16:33:45.045268+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
    "class": "NEEDS REVIEW",
    "reason": "Possibly relevant but age unclear, production type unclear",
    "info": {
@@ -740,7 +1054,7 @@
    },
    "contact": "+91 99470 04097",
    "notified_class": "NEEDS REVIEW",
-   "scans": 1
+   "scans": 2
   },
   {
    "id": "b8cb8afe2c1b",
@@ -755,7 +1069,7 @@
    "published": "2026-12-01T13:52:58.000Z",
    "poster": "posters/b8cb8afe2c1b.jpg",
    "first_seen": "2026-12-02T16:33:45.045268+05:30",
-   "last_seen": "2026-12-02T16:33:45.045268+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
    "class": "REJECTED",
    "reason": "Age requirement does not fit",
    "info": {
@@ -763,7 +1077,7 @@
    },
    "contact": null,
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   {
    "id": "9756c0d25171",
@@ -778,7 +1092,7 @@
    "published": "2026-12-02T08:21:12.000Z",
    "poster": "posters/9756c0d25171.jpg",
    "first_seen": "2026-12-02T16:33:45.045268+05:30",
-   "last_seen": "2026-12-02T16:33:45.045268+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
    "class": "REJECTED",
    "reason": "Age requirement does not fit",
    "info": {
@@ -786,7 +1100,7 @@
    },
    "contact": "mollywoodtalent@gmail.com, 8156875370, 97467 99919",
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   {
    "id": "d53083f6bc9d",
@@ -824,13 +1138,13 @@
    "published": "2026-11-30T13:15:20.000Z",
    "poster": "posters/26bfda7e617c.jpg",
    "first_seen": "2026-12-01T08:21:17.261084+05:30",
-   "last_seen": "2026-12-02T16:33:45.045268+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
    "class": "REJECTED",
    "reason": "No casting/audition signal in text",
    "info": {},
    "contact": null,
    "notified_class": null,
-   "scans": 2
+   "scans": 3
   },
   {
    "id": "51c440b437c3",
@@ -845,13 +1159,13 @@
    "published": "2026-11-30T09:20:42.000Z",
    "poster": "posters/51c440b437c3.jpg",
    "first_seen": "2026-12-01T08:21:17.261084+05:30",
-   "last_seen": "2026-12-02T16:33:45.045268+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
    "class": "REJECTED",
    "reason": "No casting/audition signal in text",
    "info": {},
    "contact": null,
    "notified_class": null,
-   "scans": 2
+   "scans": 3
   },
   {
    "id": "2493da8b1179",
@@ -866,13 +1180,13 @@
    "published": "2026-11-30T04:42:12.000Z",
    "poster": "posters/2493da8b1179.jpg",
    "first_seen": "2026-12-01T08:21:17.261084+05:30",
-   "last_seen": "2026-12-02T16:33:45.045268+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
    "class": "REJECTED",
    "reason": "No casting/audition signal in text",
    "info": {},
    "contact": null,
    "notified_class": null,
-   "scans": 2
+   "scans": 3
   },
   {
    "id": "4f860d9acd51",
@@ -887,13 +1201,13 @@
    "published": "2026-11-30T06:46:39.000Z",
    "poster": "posters/4f860d9acd51.jpg",
    "first_seen": "2026-12-01T08:21:17.261084+05:30",
-   "last_seen": "2026-12-02T16:33:45.045268+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
    "class": "REJECTED",
    "reason": "No casting/audition signal in text",
    "info": {},
    "contact": null,
    "notified_class": null,
-   "scans": 2
+   "scans": 3
   },
   {
    "id": "8d34b5f86ef0",
@@ -908,7 +1222,7 @@
    "published": "2026-11-30T12:30:43.000Z",
    "poster": "posters/8d34b5f86ef0.jpg",
    "first_seen": "2026-12-01T08:21:17.261084+05:30",
-   "last_seen": "2026-12-02T16:33:45.045268+05:30",
+   "last_seen": "2026-12-03T20:42:58.808387+05:30",
    "class": "REJECTED",
    "reason": "Age requirement does not fit",
    "info": {
@@ -916,7 +1230,7 @@
    },
    "contact": "8590024699",
    "notified_class": null,
-   "scans": 2
+   "scans": 3
   },
   {
    "id": "48c6c544cd00",
@@ -7730,78 +8044,6 @@
    "contact": "8848936347",
    "notified_class": "NEEDS REVIEW",
    "scans": 7
-  },
-  {
-   "id": "1e78796e4b1b",
-   "title": "🎬 CASTING CALL Looking for one boy and one girl (ages 9–13) for a diploma short film by SI",
-   "text": "🎬 CASTING CALL\n\nLooking for one boy and one girl (ages 9–13) for a diploma short film by SIFA Film School under Magic Frames.\n\n📍 Kerala\n📞 7306942528 | 8590065876\n\n#KidsCasting #childcasting\n#ChildArtist #ChildActor\n.\n.\n.\n.\n🎥 കാസ്റ്റിംഗ് കോൾ – ഡിപ്ലോമ ഷോർട്ട് ഫിലിമിലേക്ക്!\n\nMagic Frames, SiFA (South Indian Film Academy) യുമായി സഹകരിച്ച് ഒരുക്കുന്ന ഡിപ്ലോമ ഷോർട്ട് ഫിലിമിലേക്ക് രണ്ട് ബാലതാരങ്ങളെ തേടുന്നു.\n\n👧 പെൺകുട്ടി: 9–13 വയസ്സ്\n👦 ആൺകുട്ടി: 9–13 വയസ്സ്\n\n✨ ആവശ്യകതകൾ: 🎭 ക്യാമറയ്ക്ക് മുന്നിൽ ആത്മവിശ്വാസത്തോടെ സ്വാഭാവികമായി അഭിനയിക്കാൻ കഴിയുന്ന കുട്ടികൾ. 🌟 പുതുമുഖങ്ങൾക്കും അവസരം! ✅ മുൻപ് അഭിനയിച്ച പരിചയം ആവശ്യമില്ല.\n📍 ഷൂട്ടിംഗ് ലൊക്കേഷൻ: കേരളം\n\n📩 അപേക്ഷിക്കേണ്ട വിധം: കുട്ടികളുടെ ഏറ്റവും പുതിയ ഫോട്ടോകളും ഒരു ചെറിയ ഇൻട്രൊഡക്ഷൻ വീഡിയോയും മാതാപിതാക്കൾ/രക്ഷിതാക്കൾ WhatsApp വഴി അയക്കുക.\n\n📱 ബന്ധപ്പെടുക:\n7306942528 | 8590065876\n\n📢 അഭിനയിക്കാൻ താൽപര്യമുള്ള കുട്ടികളെ അറിയാമെങ്കിൽ ഈ അവസരം അവരുടെ മാതാപിതാക്കളിലേക്ക് ഷെയർ ചെയ്യൂ!\nMAGIC FRAMES z 1 FO ACABEMY |\n\nDIPLOMA SHORT FILM\n\nCASTING\nCAM\n\nGIRI BOY\n\n9-13 YEARS 9-13 YEARS\n\n© 7306942528 | 8590065876",
-   "urls": [
-    "https://www.instagram.com/p/Deo6m1mT8vK/"
-   ],
-   "sources": [
-    "instagram:malayalam_castingcalls"
-   ],
-   "published": "2026-10-18T14:39:07.000Z",
-   "poster": "posters/1e78796e4b1b.jpg",
-   "first_seen": "2026-10-19T18:43:57.079140+05:30",
-   "last_seen": "2026-10-22T18:48:22.942325+05:30",
-   "class": "NEEDS REVIEW",
-   "reason": "Kid role mentioned but stated ages may not fit",
-   "info": {
-    "deadline": null
-   },
-   "contact": "7306942528, 8590065876",
-   "notified_class": "NEEDS REVIEW",
-   "scans": 11
-  },
-  {
-   "id": "63b247079d5d",
-   "title": "#kidsmodel #kidsfashion #kidscasting #brandshoot",
-   "text": "#kidsmodel #kidsfashion #kidscasting #brandshoot\nFestive Collection a\n\nPRINT =\nSHOOT 1\n\nAge\n01 - 15 Years\n\nWhatsapp 8848936347",
-   "urls": [
-    "https://www.instagram.com/p/Den1MR5pIAU/"
-   ],
-   "sources": [
-    "instagram:castingmalayalam"
-   ],
-   "published": "2026-10-18T04:31:46.000Z",
-   "poster": "posters/63b247079d5d.jpg",
-   "first_seen": "2026-10-18T18:30:23.267011+05:30",
-   "last_seen": "2026-10-21T13:07:08.092856+05:30",
-   "class": "NEEDS REVIEW",
-   "reason": "Possibly relevant but location unclear",
-   "info": {
-    "deadline": null,
-    "gender": "any",
-    "location": null,
-    "type": "brand"
-   },
-   "contact": "8848936347",
-   "notified_class": "NEEDS REVIEW",
-   "scans": 9
-  },
-  {
-   "id": "e9f68353fc29",
-   "title": "Join Cmofficial for exclusive casting calls #textileshoot #tvcshoot #castingcall",
-   "text": "Join Cmofficial for exclusive casting calls\n\n#textileshoot #tvcshoot #castingcall\nLocation : ത്ത ge Sequence:\n: മി ! ct Diwali Story\nAd Shoot\n\nARTISTS REQUIRED\n\nAll Models + Character & Dialogue Artists WY |\nOld Men & Ladies - 2 Pairs . —\n\nAge : 50 to 60 P ARTIST PREFERENCE =\n\nMiddle-Aged Men & Ladies - 4 Pairs\n\n[;\n\n—_ ഷ്‌\n3 *\n:\n\nസ\n\nAge : 40 to 50 ഫര്‌ SGood-looking Kongu / Traditional *\n~ Village Look artists\n\nYoung Men & Ladies - 3 Pairs ന റ\n\nAge : 25 to 35 SY Te & Dialogue Delivery\n\nYoung Modern 6 - 4 Nos ഗ്‌ Must be interested in\nAge : 20 to 28 ~ continuous shoots\n\nYoung Modern Boys - 4 Nos\nAge : 25 to 30\nGood model presence +\n\nKids (Boys & Girls) - traditional looks. 1\nAge: 510 15\n\nHome Maid (Male & Female) - ഞ്ഞ: തത\nAge : 30 to 45 : ms,\n\n൫൫൭൭൭൭9൭\n\n_-— oo\n\nപ. Whatsapp 8848936347\n\neo ൦ ഥി\nക്‌ = [1",
-   "urls": [
-    "https://www.instagram.com/p/DemVVTYRgsa/"
-   ],
-   "sources": [
-    "instagram:castingmalayalam"
-   ],
-   "published": "2026-10-17T14:34:08.000Z",
-   "poster": "posters/e9f68353fc29.jpg",
-   "first_seen": "2026-10-18T18:30:23.267011+05:30",
-   "last_seen": "2026-10-21T13:07:08.092856+05:30",
-   "class": "NEEDS REVIEW",
-   "reason": "Kid role mentioned but stated ages may not fit",
-   "info": {
-    "deadline": null
-   },
-   "contact": "8848936347",
-   "notified_class": "NEEDS REVIEW",
-   "scans": 9
   }
  ]
 }
