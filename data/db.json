@@ -9302,7 +9302,7 @@
    "published": "2026-12-19T10:24:47.000Z",
    "poster": "posters/fca2bbe1cd06.jpg",
    "first_seen": "2026-12-19T22:43:45.214388+05:30",
-   "last_seen": "2026-12-22T02:43:18.794026+05:30",
+   "last_seen": "2026-12-23T01:01:47.733322+05:30",
    "class": "REJECTED",
    "reason": "Age requirement does not fit",
    "info": {
@@ -9310,7 +9310,7 @@
    },
    "contact": "8594014193",
    "notified_class": null,
-   "scans": 3
+   "scans": 4
   },
   "05deceb1e985": {
    "id": "05deceb1e985",
@@ -9326,7 +9326,7 @@
    "published": "2026-12-19T02:30:13.000Z",
    "poster": null,
    "first_seen": "2026-12-19T22:43:45.214388+05:30",
-   "last_seen": "2026-12-22T02:43:18.794026+05:30",
+   "last_seen": "2026-12-23T01:01:47.733322+05:30",
    "class": "NEEDS REVIEW",
    "reason": "Possibly relevant but age unclear, location unclear",
    "info": {
@@ -9337,7 +9337,7 @@
    },
    "contact": null,
    "notified_class": "NEEDS REVIEW",
-   "scans": 4
+   "scans": 5
   },
   "e003f651dae3": {
    "id": "e003f651dae3",
@@ -9668,7 +9668,7 @@
    "published": "2026-12-20T12:28:37.000Z",
    "poster": "posters/e9bdcc51b0ed.jpg",
    "first_seen": "2026-12-20T22:57:28.229032+05:30",
-   "last_seen": "2026-12-22T02:43:18.794026+05:30",
+   "last_seen": "2026-12-23T01:01:47.733322+05:30",
    "class": "REJECTED",
    "reason": "No child requirement found",
    "info": {
@@ -9676,7 +9676,7 @@
    },
    "contact": "9961266444",
    "notified_class": null,
-   "scans": 2
+   "scans": 3
   },
   "5cf41716a515": {
    "id": "5cf41716a515",
@@ -9692,7 +9692,7 @@
    "published": "2026-12-20T05:31:51.000Z",
    "poster": "posters/5cf41716a515.jpg",
    "first_seen": "2026-12-20T22:57:28.229032+05:30",
-   "last_seen": "2026-12-22T02:43:18.794026+05:30",
+   "last_seen": "2026-12-23T01:01:47.733322+05:30",
    "class": "REJECTED",
    "reason": "Age requirement does not fit",
    "info": {
@@ -9700,7 +9700,7 @@
    },
    "contact": "+91 81290 40349, +91 8891111255, +91 97450 97827, 91 97450 97827",
    "notified_class": null,
-   "scans": 2
+   "scans": 3
   },
   "4e92a5c68beb": {
    "id": "4e92a5c68beb",
@@ -9716,7 +9716,7 @@
    "published": "2026-12-21T07:59:04.000Z",
    "poster": "posters/4e92a5c68beb.jpg",
    "first_seen": "2026-12-22T02:43:18.794026+05:30",
-   "last_seen": "2026-12-22T02:43:18.794026+05:30",
+   "last_seen": "2026-12-23T01:01:47.733322+05:30",
    "class": "REJECTED",
    "reason": "No child requirement found",
    "info": {
@@ -9724,7 +9724,7 @@
    },
    "contact": "+91 9142425050, cinemapranthaofficial@gmail.com",
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   "2c96495483ec": {
    "id": "2c96495483ec",
@@ -9740,13 +9740,13 @@
    "published": "2026-12-21T13:44:04.000Z",
    "poster": "posters/2c96495483ec.jpg",
    "first_seen": "2026-12-22T02:43:18.794026+05:30",
-   "last_seen": "2026-12-22T02:43:18.794026+05:30",
+   "last_seen": "2026-12-23T01:01:47.733322+05:30",
    "class": "REJECTED",
    "reason": "No casting/audition signal in text",
    "info": {},
    "contact": null,
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   "1db0fe2f3828": {
    "id": "1db0fe2f3828",
@@ -10121,6 +10121,170 @@
    },
    "contact": null,
    "notified_class": "NEEDS REVIEW",
+   "scans": 1
+  },
+  "e03106600e20": {
+   "id": "e03106600e20",
+   "title": "Casting call",
+   "text": "Casting call\nLOOKING FOR SOUTH INDIA\n\nMALE || 40-50year old\n\nWhatsApp to 62823 01840\nCO CASTMEPERFECT",
+   "key": "casting call looking for south india male  4050year old whatsapp to 62823 01840 co castmeperfect",
+   "urls": [
+    "https://www.instagram.com/p/DhPPKj2MQUi/"
+   ],
+   "sources": [
+    "instagram:castmeperfect"
+   ],
+   "published": "2026-12-22T04:52:03.000Z",
+   "poster": "posters/e03106600e20.jpg",
+   "first_seen": "2026-12-23T01:01:47.733322+05:30",
+   "last_seen": "2026-12-23T01:01:47.733322+05:30",
+   "class": "REJECTED",
+   "reason": "Age requirement does not fit",
+   "info": {
+    "deadline": null
+   },
+   "contact": "62823 01840",
+   "notified_class": null,
+   "scans": 1
+  },
+  "17bac1326deb": {
+   "id": "17bac1326deb",
+   "title": "Some looks speak without saying a word. ❤️ A saree that makes every moment worth rememberi",
+   "text": "Some looks speak without saying a word. ❤️\n\nA saree that makes every moment worth remembering.\n\nDiscover the art of dressing with IRAI.\n\nShoot for : IRAI\nDirection & Videography: @fashiongurulukman\nProduction: @lukmancefilms\nTalent: @lukmancemodelmanagement\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#LukmanceFilms #LukmanceModelManagement #SareeStyle #FashionReel #IndianFashion",
+   "key": "some looks speak without saying a word  a saree that makes every moment worth remembering discover the art of dressing with irai shoot for  irai direction  videography fashiongurulukman production lukmancefilms talent lukmancemodelmanagement                lukmancefilms lukmancemodelmanagement sareestyle fashionreel indianfashion",
+   "urls": [
+    "https://www.instagram.com/p/DhP0xauSQop/"
+   ],
+   "sources": [
+    "instagram:lukmancemodelmanagement"
+   ],
+   "published": "2026-12-22T10:24:09.000Z",
+   "poster": "posters/17bac1326deb.jpg",
+   "first_seen": "2026-12-23T01:01:47.733322+05:30",
+   "last_seen": "2026-12-23T01:01:47.733322+05:30",
+   "class": "REJECTED",
+   "reason": "No casting/audition signal in text",
+   "info": {},
+   "contact": null,
+   "notified_class": null,
+   "scans": 1
+  },
+  "b02016bd015a": {
+   "id": "b02016bd015a",
+   "title": "Made for celebrations. Designed to stand apart.💚 A captivating cocktail look that brings t",
+   "text": "Made for celebrations. Designed to stand apart.💚\n\nA captivating cocktail look that brings together contemporary style and a distinctive statement. The perfect choice for a Sangeet evening filled with music, movement and unforgettable moments.\n\nLet your style speak before you do. ✨\n\nShoot for: IRAI\n\nDirection & Videography: @fashiongurulukman\nProduction: @lukmancefilms\nTalent: @lukmancemodelmanagement\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n #IRAIboutique #CocktailFashion #SangeetStyle #OccasionWear #PartyEdit, LukmanceFilms LukmanceModelManagement",
+   "key": "made for celebrations designed to stand apart a captivating cocktail look that brings together contemporary style and a distinctive statement the perfect choice for a sangeet evening filled with music movement and unforgettable moments let your style speak before you do  shoot for irai direction  videography fashiongurulukman production lukmancefilms talent lukmancemodelmanagement              iraiboutique cocktailfashion sangeetstyle occasionwear partyedit lukmancefilms lukmancemodelmanagement",
+   "urls": [
+    "https://www.instagram.com/p/DhPMW7vyM3a/"
+   ],
+   "sources": [
+    "instagram:lukmancemodelmanagement"
+   ],
+   "published": "2026-12-22T04:31:01.000Z",
+   "poster": "posters/b02016bd015a.jpg",
+   "first_seen": "2026-12-23T01:01:47.733322+05:30",
+   "last_seen": "2026-12-23T01:01:47.733322+05:30",
+   "class": "REJECTED",
+   "reason": "No casting/audition signal in text",
+   "info": {},
+   "contact": null,
+   "notified_class": null,
+   "scans": 1
+  },
+  "e8d20f57a013": {
+   "id": "e8d20f57a013",
+   "title": "മഹാഗണപതി മൂവീസ് അവതരിപ്പിക്കുന്നു കാസ്റ്റിംഗ് കോൾ വനിതാ അഭിനേതാക്കളെ ആവശ്യമുണ്ട് പ്രായപരിധ",
+   "text": "മഹാഗണപതി മൂവീസ് അവതരിപ്പിക്കുന്നു\n\nകാസ്റ്റിംഗ് കോൾ\n\nവനിതാ അഭിനേതാക്കളെ ആവശ്യമുണ്ട്\n\nപ്രായപരിധി: 17 – 30 വയസ്സ്\n\nനിങ്ങളുടെ പ്രൊഫൈൽ അപ്‌ലോഡ് ചെയ്യേണ്ട വെബ്സൈറ്റ്: WWW.FILMCOLLECTIVE32.COM\n\nഓഡിഷൻ ലൊക്കേഷനുകൾ: ദുബായ് & ഗുരുവായൂർ\n\nഅപേക്ഷിക്കേണ്ട അവസാന തീയതി: 31 ഡിസംബർ 2026\n\nസിനിമ: ഗുരുവായൂർ അരങ്ങേറ്റം\n\nസംവിധാനം: രാജീവ് കൃഷ്ണ\n\nനിർമ്മാതാവ്: സുരേഷ് ബാബു ആർ\n\nരചന: വിനോദ് ഗുരുവായൂർ\n\nMGM\n\nUMF – ഉണ്ണി മുകുന്ദൻ ഫിലിംസ്\n| CASTING CALL 1\n\nFEMALE ACTORS\n\nDUBAI & GURUVAYOOR * 31 DEC 2026\n\nമും)\n\nകസ\n\nAGE GROUP : 17 ~ 30 YEARS\nWWW.FILMCOLLECTIVE32.COM _",
+   "key": "മഹാഗണപതി മൂവീസ് അവതരിപ്പിക്കുന്നു കാസ്റ്റിംഗ് കോൾ വനിതാ അഭിനേതാക്കളെ ആവശ്യമുണ്ട് പ്രായപരിധി 17  30 വയസ്സ് നിങ്ങളുടെ പ്രൊഫൈൽ അപ്ലോഡ് ചെയ്യേണ്ട വെബ്സൈറ്റ് wwwfilmcollective32com ഓഡിഷൻ ലൊക്കേഷനുകൾ ദുബായ്  ഗുരുവായൂർ അപേക്ഷിക്കേണ്ട അവസാന തീയതി 31 ഡിസംബർ 2026 സിനിമ ഗുരുവായൂർ അരങ്ങേറ്റം സംവിധാനം രാജീവ് കൃഷ്ണ നിർമ്മാതാവ് സുരേഷ് ബാബു ആർ രചന വിനോദ് ഗുരുവായൂർ mgm umf  ഉണ്ണി മുകുന്ദൻ ഫിലിംസ്  casting call 1 female actors dubai  guruvayoor  31 dec 2026 മും കസ age group  17  30 years wwwfilmcollective32com ",
+   "urls": [
+    "https://www.instagram.com/p/DhQd4LRTQn6/"
+   ],
+   "sources": [
+    "instagram:malayalam_castingcalls"
+   ],
+   "published": "2026-12-22T16:19:52.000Z",
+   "poster": "posters/e8d20f57a013.jpg",
+   "first_seen": "2026-12-23T01:01:47.733322+05:30",
+   "last_seen": "2026-12-23T01:01:47.733322+05:30",
+   "class": "REJECTED",
+   "reason": "Age requirement does not fit",
+   "info": {
+    "deadline": "2026-12-31"
+   },
+   "contact": null,
+   "notified_class": null,
+   "scans": 1
+  },
+  "38b5b6852fed": {
+   "id": "38b5b6852fed",
+   "title": "🚨 13 SPOTS. ONE CAMERA. COULD YOU BE THE NEXT FACE? 🎬 Your chance to get noticed starts he",
+   "text": "🚨 13 SPOTS. ONE CAMERA. COULD YOU BE THE NEXT FACE? 🎬\n\nYour chance to get noticed starts here!\n\nFILM WORKS – URGENT CASTING CALL | FW26-151\n\nWe’re scouting talented artists for an upcoming advertisement shoot!\n\n🎭 ROLES OPEN:\n\n* 10 Male Artists | Age 20–40\n* 3 Female Artists | Age 28–35\n\n📍 Date & Location will be shared only with shortlisted talents.\n\n🔥 STOP WAITING FOR YOUR BIG BREAK. START AUDITIONING FOR IT!\n\nAPPLY NOW:\n🌐 www.filmworks.in\n\n📞 +91 8064522192\n💬 WhatsApp: Text Only\n\n⏰ Support Hours: 10 AM – 6 PM\n\nTag someone who deserves to be in front of the camera!\n\n#FilmWorks #CastingCall #UrgentCasting #ChennaiCasting #ActorsWanted #AdFilmCasting #MaleActors #FemaleActors #ArtistHunt #FreshTalent\nCASTING\n\nMALE & FEMALE ARTISTS FOR AN ADVERTISEMENT ച\n\nഉ\" We are looking for male and female artists for multiple\nroles in an advertisement shoot\n\nAPPLICANT REQUIREMENTS\n\n20-40 AGE 28-35 AGE\n\nDate & Location will be shared\nonly with shortlisted talents\n\nFOR MORE CASTING ENQUIRIES\n& Call: +91 8064522192 | © WhatsApp: Text Only\nSupport Hours: 10:00 AM - 6:00 PM\n\nAPPLICATIONS ACCEPTED ONLY THROUGH\n\nWWW.FILMWORKS.IN\n\n4, Available on the JOIN OUR\n\nGET IT ON\n$$ ഗ്വാ മട ക Google Play WhatsApp Channel",
+   "key": " 13 spots one camera could you be the next face  your chance to get noticed starts here film works  urgent casting call  fw26151 were scouting talented artists for an upcoming advertisement shoot  roles open  10 male artists  age 2040  3 female artists  age 2835  date  location will be shared only with shortlisted talents  stop waiting for your big break start auditioning for it apply now  wwwfilmworksin  91 8064522192  whatsapp text only  support hours 10 am  6 pm tag someone who deserves to be in front of the camera filmworks castingcall urgentcasting chennaicasting actorswanted adfilmcastin",
+   "urls": [
+    "https://www.instagram.com/p/DhM9dX5oYhK/"
+   ],
+   "sources": [
+    "hashtag:#tag"
+   ],
+   "published": "2026-12-21T07:38:43.000Z",
+   "poster": "posters/38b5b6852fed.jpg",
+   "first_seen": "2026-12-23T01:01:47.733322+05:30",
+   "last_seen": "2026-12-23T01:01:47.733322+05:30",
+   "class": "REJECTED",
+   "reason": "Age requirement does not fit",
+   "info": {
+    "deadline": null
+   },
+   "contact": "+91 8064522192",
+   "notified_class": null,
+   "scans": 1
+  },
+  "416c3ba97cb5": {
+   "id": "416c3ba97cb5",
+   "title": "Priority for Actors from Keralam #castingcall #actorlife #audition",
+   "text": "Priority for Actors from Keralam \n\n#castingcall \n#actorlife \n#audition\nSTARDUST\nCASTING\nനി\n\nച്‌്‌\n\nWEB SERIES FOR A\nMAJOR OTT PLATFORM.\n\nMOTHER FATHER പട\n\n—\nAge: 35 - 40 i\nTawil - Malayali Bi Early 40s Age: 8\nPlantation Worker ypical Family Man\n\nDAUGHTER 6000 ന\nAge: ae than 7 Age: Early 30s അം ത്ത\nYounger Sister of the Son Ipeceeng Looking os ലം\n(Face won't be revealed) Slightty Dark Skinned\n\nDATES : JANUARY 4TH ONWARDS\n\nstardustcastingcall@gmail.com | gq Bho yeh | DM\n+ 673 09145",
+   "key": "priority for actors from keralam castingcall actorlife audition stardust casting നി ച്് web series for a major ott platform mother father പട  age 35  40 i tawil  malayali bi early 40s age 8 plantation worker ypical family man daughter 6000 ന age ae than 7 age early 30s അം ത്ത younger sister of the son ipeceeng looking os ലം face wont be revealed slightty dark skinned dates  january 4th onwards stardustcastingcallgmailcom  gq bho yeh  dm  673 09145",
+   "urls": [
+    "https://www.instagram.com/p/DhQTWwPIM0o/"
+   ],
+   "sources": [
+    "hashtag:#tag"
+   ],
+   "published": "2026-12-22T14:47:45.000Z",
+   "poster": "posters/416c3ba97cb5.jpg",
+   "first_seen": "2026-12-23T01:01:47.733322+05:30",
+   "last_seen": "2026-12-23T01:01:47.733322+05:30",
+   "class": "REJECTED",
+   "reason": "Age requirement does not fit",
+   "info": {
+    "deadline": "2027-01-04"
+   },
+   "contact": "stardustcastingcall@gmail.com",
+   "notified_class": null,
+   "scans": 1
+  },
+  "b3d7b4fdd42f": {
+   "id": "b3d7b4fdd42f",
+   "title": "Looking for fresh faces to cast#vistascasting",
+   "text": "Looking for fresh faces to cast#vistascasting",
+   "key": "looking for fresh faces to castvistascasting",
+   "urls": [
+    "https://www.instagram.com/p/DhHwkbFzGvq/"
+   ],
+   "sources": [
+    "hashtag:#tag"
+   ],
+   "published": "2026-12-19T07:10:17.000Z",
+   "poster": "posters/b3d7b4fdd42f.jpg",
+   "first_seen": "2026-12-23T01:01:47.733322+05:30",
+   "last_seen": "2026-12-23T01:01:47.733322+05:30",
+   "class": "REJECTED",
+   "reason": "No child requirement found",
+   "info": {
+    "deadline": null
+   },
+   "contact": null,
+   "notified_class": null,
    "scans": 1
   }
  },
@@ -11586,6 +11750,26 @@
    },
    "new": 17,
    "emailed": true,
+   "health": "ok"
+  },
+  {
+   "time": "2026-12-23T01:01:47.733322+05:30",
+   "sources": {
+    "instagram": {
+     "ok": true,
+     "count": 8
+    },
+    "hashtags": {
+     "ok": true,
+     "count": 40
+    },
+    "search": {
+     "ok": true,
+     "count": 0
+    }
+   },
+   "new": 7,
+   "emailed": false,
    "health": "ok"
   }
  ],
