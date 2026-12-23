@@ -1,26 +1,6 @@
 {
- "generated": "2026-12-23T01:01:47.733322+05:30",
+ "generated": "2026-12-24T00:42:52.769534+05:30",
  "scans": [
-  {
-   "time": "2026-11-23T01:23:59.807146+05:30",
-   "sources": {
-    "instagram": {
-     "ok": true,
-     "count": 6
-    },
-    "hashtags": {
-     "ok": true,
-     "count": 50
-    },
-    "search": {
-     "ok": true,
-     "count": 0
-    }
-   },
-   "new": 7,
-   "emailed": true,
-   "health": "ok"
-  },
   {
    "time": "2026-11-24T05:40:12.040634+05:30",
    "sources": {
@@ -600,9 +580,203 @@
    "new": 7,
    "emailed": false,
    "health": "ok"
+  },
+  {
+   "time": "2026-12-24T00:42:52.769534+05:30",
+   "sources": {
+    "instagram": {
+     "ok": true,
+     "count": 15
+    },
+    "hashtags": {
+     "ok": true,
+     "count": 32
+    },
+    "search": {
+     "ok": true,
+     "count": 0
+    }
+   },
+   "new": 8,
+   "emailed": true,
+   "health": "ok"
   }
  ],
  "opps": [
+  {
+   "id": "e162ab840e3d",
+   "title": "A little glamour, a touch of elegance. 💚 A striking green cocktail look for your special c",
+   "text": "A little glamour, a touch of elegance. 💚\n\nA striking green cocktail look for your special celebrations.\n\nDM us for customisation enquiries. 💌\n\n[ IRAI, Boutique, Kochi, Wedding Fashion, Cocktail Dress ]",
+   "urls": [
+    "https://www.instagram.com/p/DhNjnqOESNv/"
+   ],
+   "sources": [
+    "instagram:irai_boutique_"
+   ],
+   "published": "2026-12-21T13:12:05.000Z",
+   "poster": "posters/e162ab840e3d.jpg",
+   "first_seen": "2026-12-24T00:42:52.769534+05:30",
+   "last_seen": "2026-12-24T00:42:52.769534+05:30",
+   "class": "REJECTED",
+   "reason": "No casting/audition signal in text",
+   "info": {},
+   "contact": null,
+   "notified_class": null,
+   "scans": 1
+  },
+  {
+   "id": "9628ac6a8102",
+   "title": "A statement in green, finished with elegance. 💚 A beautiful cocktail look for your special",
+   "text": "A statement in green, finished with elegance. 💚\n\nA beautiful cocktail look for your special celebrations.\n\nDM us for customisation enquiries. 💌\n\n[ IRAI, Boutique, Kochi, Wedding Fashion, Cocktail Dress ]\nMh\n\nEFRORTLESSLY\n\nA statement of confidence, wrapped in timeless elegance.",
+   "urls": [
+    "https://www.instagram.com/p/DhNja6QEZjl/"
+   ],
+   "sources": [
+    "instagram:irai_boutique_"
+   ],
+   "published": "2026-12-21T13:10:20.000Z",
+   "poster": "posters/9628ac6a8102.jpg",
+   "first_seen": "2026-12-24T00:42:52.769534+05:30",
+   "last_seen": "2026-12-24T00:42:52.769534+05:30",
+   "class": "REJECTED",
+   "reason": "No casting/audition signal in text",
+   "info": {},
+   "contact": null,
+   "notified_class": null,
+   "scans": 1
+  },
+  {
+   "id": "5d3837790eab",
+   "title": "A touch of glamour for every celebration. 💚 A statement green cocktail look, defined by el",
+   "text": "A touch of glamour for every celebration. 💚\n\nA statement green cocktail look, defined by elegance and charm.\n\nDM us for customisation enquiries. 💌\n\n[ IRAI, Boutique, Kochi, Wedding Fashion, Cocktail Dress ]",
+   "urls": [
+    "https://www.instagram.com/p/DhNiHeER0FA/"
+   ],
+   "sources": [
+    "instagram:irai_boutique_"
+   ],
+   "published": "2026-12-21T13:00:39.000Z",
+   "poster": "posters/5d3837790eab.jpg",
+   "first_seen": "2026-12-24T00:42:52.769534+05:30",
+   "last_seen": "2026-12-24T00:42:52.769534+05:30",
+   "class": "REJECTED",
+   "reason": "No casting/audition signal in text",
+   "info": {},
+   "contact": null,
+   "notified_class": null,
+   "scans": 1
+  },
+  {
+   "id": "cac17c29fa40",
+   "title": "A moment made unforgettable. A gown designed to make every glance count. 🤍 For the bride w",
+   "text": "A moment made unforgettable. A gown designed to make every glance count. 🤍\n\nFor the bride who deserves nothing less than extraordinary.\n\nShoot for: IRAI \nDirection & Videography: @fashiongurulukman Production: @lukmancefilms\nTalent: @lukmancemodelmanagement\n\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n #WeddingGown #BridalWear #LukmanceModelManagement #LukmanceFilms #BridalFashion",
+   "urls": [
+    "https://www.instagram.com/p/DhR3Vr8SI3N/"
+   ],
+   "sources": [
+    "instagram:lukmancemodelmanagement"
+   ],
+   "published": "2026-12-23T05:23:27.000Z",
+   "poster": "posters/cac17c29fa40.jpg",
+   "first_seen": "2026-12-24T00:42:52.769534+05:30",
+   "last_seen": "2026-12-24T00:42:52.769534+05:30",
+   "class": "REJECTED",
+   "reason": "No casting/audition signal in text",
+   "info": {},
+   "contact": null,
+   "notified_class": null,
+   "scans": 1
+  },
+  {
+   "id": "60cf544a58b7",
+   "title": "'തിരൂർ ഏരിയയിൽ നിന്നും ( മലപ്പുറം ജില്ല ) റീൽസിൽ അഭിനയിക്കാൻ താല്പര്യം ഉള്ള അഭിനേതാക്കൾ അവ",
+   "text": "'തിരൂർ ഏരിയയിൽ നിന്നും ( മലപ്പുറം ജില്ല ) റീൽസിൽ അഭിനയിക്കാൻ താല്പര്യം ഉള്ള അഭിനേതാക്കൾ അവരുടെ പോർട്ട്ഫോളിയോ അയച്ചു തരിക.\nMale / Female\n( All Age Categories )\nWhatsapp : 8086581585'\n“ തിമൂര്‍ (92181300 eile) wad Milango\n\nlod അഭിനയിക്കാന്‍\nറീല്‍സ ഉള്ള അഭിനേതാക്കള്‍\n\nഅവരുടെ പോര്‍ട്ട്‌ഫോളിയോ\nഅയച്ചു തരിക. «\n\nMale/Female }*\n\nCont |\nഉം _ i\nSN © whatsapp : 8086581585) 4\n\n— /",
+   "urls": [
+    "https://www.instagram.com/p/DhTAsDzT_Sg/"
+   ],
+   "sources": [
+    "instagram:malayalam_castingcalls"
+   ],
+   "published": "2026-12-23T16:02:34.000Z",
+   "poster": "posters/60cf544a58b7.jpg",
+   "first_seen": "2026-12-24T00:42:52.769534+05:30",
+   "last_seen": "2026-12-24T00:42:52.769534+05:30",
+   "class": "REJECTED",
+   "reason": "No casting/audition signal in text",
+   "info": {},
+   "contact": "8086581585",
+   "notified_class": null,
+   "scans": 1
+  },
+  {
+   "id": "57f2d5f631bf",
+   "title": "CASTING CALL APPU PATHU PAPPU പ്രൊഡക്ഷൻസിന്റെ ബാനറിൽ ജോജു ജോർജ്ജ് നായകനാവുന്ന പുതിയ ചിത്രത",
+   "text": "CASTING CALL\n\nAPPU PATHU PAPPU\n\nപ്രൊഡക്ഷൻസിന്റെ ബാനറിൽ ജോജു ജോർജ്ജ് നായകനാവുന്ന പുതിയ ചിത്രത്തിലേക്ക് അഭിനേതാക്കളെ തേടുന്നു.\n\nSCREEN AGE:\n\n* GIRL – 16 YRS\n\n* GIRL – 14 YRS\n\nതാൽപര്യമുള്ളവർ എഡിറ്റ് ചെയ്യാത്ത ഫോട്ടോകളും സ്വയം പരിചയപ്പെടുത്തുന്ന വീഡിയോയും സഹിതം ബന്ധപ്പെടുക.\n\nWHATSAPP NUMBER: +91 95673 25550\n\nLAST DATE: 28 DEC 2026\nCASTING CALL\n\nAPPU PATHU PAPPU\nപ്രൊഡക്ഷന്‍സിന്റെ ബാനറില്‍\n\nജോജു ജോര്‍ങ്ങ്‌\nനായകുനാവുന്ന പൂതിയ ചിത്രത്തിലേക്ക്‌\nഅഭിനേതാക്കളെ തേടുന്നു.\n\nSCREEN AGE :\nGIRL - 16 YRS\nGIRL - 14 YRS\n\nതാരുഖര്യമുള്ളവര്‍ എഡിറ്റ്‌ ചെയ്യാത്ത ഫോട്ടോകളും\nസ്വയം പരിചയടദ്ധെടുത്തുന്ന\nവീഡിയോയും സഹിതം ബന്ധപ്പെടുക.\n\nWHATAPP NUMBER : +91 95673 25550\nLAST DATE : 28 DEC 2026",
+   "urls": [
+    "https://www.instagram.com/p/DhSe-VZTOoC/"
+   ],
+   "sources": [
+    "instagram:malayalam_castingcalls"
+   ],
+   "published": "2026-12-23T11:08:07.000Z",
+   "poster": "posters/57f2d5f631bf.jpg",
+   "first_seen": "2026-12-24T00:42:52.769534+05:30",
+   "last_seen": "2026-12-24T00:42:52.769534+05:30",
+   "class": "REJECTED",
+   "reason": "No child requirement found",
+   "info": {
+    "deadline": "2026-12-28"
+   },
+   "contact": "+91 95673 25550",
+   "notified_class": null,
+   "scans": 1
+  },
+  {
+   "id": "12f8c2b46b11",
+   "title": "🎬 MALAYALAM CASTING CALLS (MCC) Discovering Talent, Connecting Dreams BABIES CASTING CALL👶",
+   "text": "🎬 MALAYALAM CASTING CALLS (MCC)\nDiscovering Talent, Connecting Dreams\n\nBABIES CASTING CALL👶\n\n4 BABIES REQUIRED for an upcoming Baby Product Advertisement\n\nAGE GROUP: 3–10 MONTHS\n\n📍 Location: Kochi\n📅 Shoot: January 2027\n⏳ Duration: One-day shoot\n(Date to be confirmed)\n\nINTERESTED PARENTS\n\nSend the following details via WhatsApp:\n\n- Baby's Name\n- Place\n- Latest Photos of the Baby\n\n📲 WhatsApp: +91 98462 82287\n\nDIRECT CASTING BY\nMALAYALAM CASTING CALLS (MCC)\n\nDiscovering Talent, Connecting Dreams.\n.\n.\n.\n.\n.\n\n🎬 മലയാളം കാസ്റ്റിംഗ് കോൾ.\n\nബേബി കാസ്റ്റിംഗ് കോൾ 👶\n\n4 കുഞ്ഞുങ്ങളെ ആവശ്യമുണ്ട്!\n\nവരാനിരിക്കുന്ന ഒരു ബേബി പ്രോഡക്റ്റ് പരസ്യ ചിത്രീകരണത്തിലേക്ക് കുഞ്ഞുങ്ങളെ ക്ഷണിക്കുന്നു.\n\nപ്രായപരിധി: 3 മുതൽ 10 മാസം വരെ\n\n📍 ലൊക്കേഷൻ: കൊച്ചി\n📅 ഷൂട്ട്: 2027 ജനുവരി\n⏳ ദൈർഘ്യം: ഒരു ദിവസത്തെ ചിത്രീകരണം\n(കൃത്യമായ തീയതി പിന്നീട് അറിയിക്കുന്നതാണ്.)\n\nതാൽപ്പര്യമുള്ള രക്ഷിതാക്കൾ ശ്രദ്ധിക്കുക\n\nതാഴെ പറയുന്ന വിവരങ്ങൾ വാട്സ്ആപ്പ് വഴി അയക്കുക:\n\n- കുഞ്ഞിന്റെ പേര്\n- സ്ഥലം\n- കുഞ്ഞിന്റെ ഏറ്റവും പുതിയ ഫോട്ടോകൾ\n\n📲 വാട്സ്ആപ്പ്: +91 98462 82287\n\nമലയാളം കാസ്റ്റിംഗ് കോളുകൾ നേരിട്ടുള്ള കാസ്റ്റിംഗ്\nMALAYALAM CASTING CALLS of )\n1G CASTING CALL\n\nBABIES\nCASTING CALL\n\n4 BABIES REQUIRED\n\nFor an upcoming Baby Product Advertisement\n\nAGE GROUP: 3-10 MONTHS\n\ni LOCATION: KOCHI iy\n{ A SHOOT: JANUARY 2027 CUE\n| DURATION: ONE-DAY SHOOT\n\n(Date to be confirmed)\n\nINTERESTED PARENTS\n\nPr Send the following details via WhatsApp: [>\ney Baby's Name |\nPlace\n\nLatest Photos of the Baby\n\n© WhatsApp: +91 98462 82287\n\nDIRECT CASTING BY\nMALAYALAM CASTING CALLS\n\nDiscovering Talent, Connecting Dreams.",
+   "urls": [
+    "https://www.instagram.com/p/DhSjSG-TM4B/"
+   ],
+   "sources": [
+    "instagram:malayalam_castingcalls"
+   ],
+   "published": "2026-12-23T11:45:38.000Z",
+   "poster": "posters/12f8c2b46b11.jpg",
+   "first_seen": "2026-12-24T00:42:52.769534+05:30",
+   "last_seen": "2026-12-24T00:42:52.769534+05:30",
+   "class": "NEEDS REVIEW",
+   "reason": "Kid role mentioned but stated ages may not fit",
+   "info": {
+    "deadline": null
+   },
+   "contact": "+91 98462 82287",
+   "notified_class": "NEEDS REVIEW",
+   "scans": 1
+  },
+  {
+   "id": "725af71245ad",
+   "title": "DM",
+   "text": "DM\nCASTING CALL\n\nADVERTISEMENT\n\nWe are looking for a female artist/model,\nage 18-25, for an upcoming advertisement.\n\nREQUIREMENT:\n\n൭ Short hair, coloured hair, or a distinctive\nhairstyle\n(for example: pixie cut, bob, curly hair, undercut,\nbrown/burgundy/blonde/highlighted hair, or\nanother unique style)\n\n൭ Must know how to ride a scooter\nconfidently\n\n൭ Fresh, expressive look suitable for an ad film\n\n9 Shoot location: Kochi | Apply from Kerala\n\nInterested candidates, please share:\n\ne Name, age, height and current location\n\ne Recent unedited photos clearly showing\nyour current hairstyle\n\nOnly shortlisted candidates will be contacted.\n\nDm @launchpadcasting\ninstagram page",
+   "urls": [
+    "https://www.instagram.com/p/DhOB9YtzK36/"
+   ],
+   "sources": [
+    "instagram:launchpadcasting"
+   ],
+   "published": "2026-12-21T17:37:14.000Z",
+   "poster": "posters/725af71245ad.jpg",
+   "first_seen": "2026-12-24T00:42:52.769534+05:30",
+   "last_seen": "2026-12-24T00:42:52.769534+05:30",
+   "class": "REJECTED",
+   "reason": "Age requirement does not fit",
+   "info": {
+    "deadline": null
+   },
+   "contact": null,
+   "notified_class": null,
+   "scans": 1
+  },
   {
    "id": "e03106600e20",
    "title": "Casting call",
@@ -616,7 +790,7 @@
    "published": "2026-12-22T04:52:03.000Z",
    "poster": "posters/e03106600e20.jpg",
    "first_seen": "2026-12-23T01:01:47.733322+05:30",
-   "last_seen": "2026-12-23T01:01:47.733322+05:30",
+   "last_seen": "2026-12-24T00:42:52.769534+05:30",
    "class": "REJECTED",
    "reason": "Age requirement does not fit",
    "info": {
@@ -624,7 +798,7 @@
    },
    "contact": "62823 01840",
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   {
    "id": "17bac1326deb",
@@ -639,13 +813,13 @@
    "published": "2026-12-22T10:24:09.000Z",
    "poster": "posters/17bac1326deb.jpg",
    "first_seen": "2026-12-23T01:01:47.733322+05:30",
-   "last_seen": "2026-12-23T01:01:47.733322+05:30",
+   "last_seen": "2026-12-24T00:42:52.769534+05:30",
    "class": "REJECTED",
    "reason": "No casting/audition signal in text",
    "info": {},
    "contact": null,
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   {
    "id": "b02016bd015a",
@@ -660,13 +834,13 @@
    "published": "2026-12-22T04:31:01.000Z",
    "poster": "posters/b02016bd015a.jpg",
    "first_seen": "2026-12-23T01:01:47.733322+05:30",
-   "last_seen": "2026-12-23T01:01:47.733322+05:30",
+   "last_seen": "2026-12-24T00:42:52.769534+05:30",
    "class": "REJECTED",
    "reason": "No casting/audition signal in text",
    "info": {},
    "contact": null,
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   {
    "id": "e8d20f57a013",
@@ -681,7 +855,7 @@
    "published": "2026-12-22T16:19:52.000Z",
    "poster": "posters/e8d20f57a013.jpg",
    "first_seen": "2026-12-23T01:01:47.733322+05:30",
-   "last_seen": "2026-12-23T01:01:47.733322+05:30",
+   "last_seen": "2026-12-24T00:42:52.769534+05:30",
    "class": "REJECTED",
    "reason": "Age requirement does not fit",
    "info": {
@@ -689,7 +863,7 @@
    },
    "contact": null,
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   {
    "id": "38b5b6852fed",
@@ -773,7 +947,7 @@
    "published": "2026-12-21T07:59:04.000Z",
    "poster": "posters/4e92a5c68beb.jpg",
    "first_seen": "2026-12-22T02:43:18.794026+05:30",
-   "last_seen": "2026-12-23T01:01:47.733322+05:30",
+   "last_seen": "2026-12-24T00:42:52.769534+05:30",
    "class": "REJECTED",
    "reason": "No child requirement found",
    "info": {
@@ -781,7 +955,7 @@
    },
    "contact": "+91 9142425050, cinemapranthaofficial@gmail.com",
    "notified_class": null,
-   "scans": 2
+   "scans": 3
   },
   {
    "id": "2c96495483ec",
@@ -796,13 +970,13 @@
    "published": "2026-12-21T13:44:04.000Z",
    "poster": "posters/2c96495483ec.jpg",
    "first_seen": "2026-12-22T02:43:18.794026+05:30",
-   "last_seen": "2026-12-23T01:01:47.733322+05:30",
+   "last_seen": "2026-12-24T00:42:52.769534+05:30",
    "class": "REJECTED",
    "reason": "No casting/audition signal in text",
    "info": {},
    "contact": null,
    "notified_class": null,
-   "scans": 2
+   "scans": 3
   },
   {
    "id": "1db0fe2f3828",
@@ -1249,7 +1423,7 @@
    "published": "2026-12-20T12:28:37.000Z",
    "poster": "posters/e9bdcc51b0ed.jpg",
    "first_seen": "2026-12-20T22:57:28.229032+05:30",
-   "last_seen": "2026-12-23T01:01:47.733322+05:30",
+   "last_seen": "2026-12-24T00:42:52.769534+05:30",
    "class": "REJECTED",
    "reason": "No child requirement found",
    "info": {
@@ -1257,7 +1431,7 @@
    },
    "contact": "9961266444",
    "notified_class": null,
-   "scans": 3
+   "scans": 4
   },
   {
    "id": "5cf41716a515",
@@ -1272,7 +1446,7 @@
    "published": "2026-12-20T05:31:51.000Z",
    "poster": "posters/5cf41716a515.jpg",
    "first_seen": "2026-12-20T22:57:28.229032+05:30",
-   "last_seen": "2026-12-23T01:01:47.733322+05:30",
+   "last_seen": "2026-12-24T00:42:52.769534+05:30",
    "class": "REJECTED",
    "reason": "Age requirement does not fit",
    "info": {
@@ -1280,7 +1454,7 @@
    },
    "contact": "+91 81290 40349, +91 8891111255, +91 97450 97827, 91 97450 97827",
    "notified_class": null,
-   "scans": 3
+   "scans": 5
   },
   {
    "id": "fca2bbe1cd06",
@@ -10154,315 +10328,6 @@
    "contact": null,
    "notified_class": "NEEDS REVIEW",
    "scans": 2
-  },
-  {
-   "id": "fb9737d63b9b",
-   "title": "Classic charm, fresh vibes, and a look that hits different! . . . . . . . . . . . #modeljo",
-   "text": "Classic charm, fresh vibes, and a look that hits different!\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#modeljourney #modelling #modellaunch #talentsofkerala #aspiringmodel \nLukmancemodelmanagement,onammodellaunch 2026,lukmanceonammodellaunch,modeling experience, modelling guidance, cat walk,Kozhikode models, kerala models, kerala talents, styling, grooming",
-   "urls": [
-    "https://www.instagram.com/p/Dfbf5Z5yRml/"
-   ],
-   "sources": [
-    "instagram:lukmanceonammodellaunch"
-   ],
-   "published": "2026-11-07T06:07:26.000Z",
-   "poster": "posters/fb9737d63b9b.jpg",
-   "first_seen": "2026-11-08T18:52:15.815752+05:30",
-   "last_seen": "2026-11-10T19:03:40.353829+05:30",
-   "class": "REJECTED",
-   "reason": "No casting/audition signal in text",
-   "info": {},
-   "contact": null,
-   "notified_class": null,
-   "scans": 3
-  },
-  {
-   "id": "6c8f52d9e907",
-   "title": "One look, endless charm. Simply beautiful, effortlessly stylish. . . . . . . . . . . . #mo",
-   "text": "One look, endless charm. Simply beautiful, effortlessly stylish.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#modeljourney #modelling #modellaunch #talentsofkerala #aspiringmodel \nLukmancemodelmanagement,onammodellaunch 2026,lukmanceonammodellaunch,modeling experience, modelling guidance, cat walk,Kozhikode models, kerala models, kerala talents, styling",
-   "urls": [
-    "https://www.instagram.com/p/DfbZn62yLpZ/"
-   ],
-   "sources": [
-    "instagram:lukmanceonammodellaunch"
-   ],
-   "published": "2026-11-07T05:18:21.000Z",
-   "poster": "posters/6c8f52d9e907.jpg",
-   "first_seen": "2026-11-08T18:52:15.815752+05:30",
-   "last_seen": "2026-11-10T19:03:40.353829+05:30",
-   "class": "REJECTED",
-   "reason": "No casting/audition signal in text",
-   "info": {},
-   "contact": null,
-   "notified_class": null,
-   "scans": 3
-  },
-  {
-   "id": "db182078346c",
-   "title": "She owns the look, defines the style, and makes every moment her own💫 . . . . . . . . . . ",
-   "text": "She owns the look, defines the style, and makes every moment her own💫\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#modeljourney #grooming #aspiringmodel #talentsofkerala #talents \nLukmancemodelmanagement,lukmanceonammodellaunch 2026,onammodellaunch, modeling experience, kerala models, models of kerala,modeling career, modeling guidance, onam models, models of 2026, talents of 2026\nKozhikode models,lukmanceonammodellaunch",
-   "urls": [
-    "https://www.instagram.com/p/DfZXObbSpF3/"
-   ],
-   "sources": [
-    "instagram:lukmanceonammodellaunch"
-   ],
-   "published": "2026-11-06T10:20:06.000Z",
-   "poster": "posters/db182078346c.jpg",
-   "first_seen": "2026-11-08T18:52:15.815752+05:30",
-   "last_seen": "2026-11-09T19:12:34.673937+05:30",
-   "class": "REJECTED",
-   "reason": "No casting/audition signal in text",
-   "info": {},
-   "contact": null,
-   "notified_class": null,
-   "scans": 2
-  },
-  {
-   "id": "ed2f96448ba0",
-   "title": "A fresh perspective. A sharper appearance. . . . . . . . . . . . . . . . #modeljourney #mo",
-   "text": "A fresh perspective. A sharper appearance.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#modeljourney #modeling #aspiringmodel #grooming #talents, talents of kerala, modeling experience, kerala models, Kozhikode models, modeling field, modeling guidance, grooming section",
-   "urls": [
-    "https://www.instagram.com/p/Dfd-bIup0QT/"
-   ],
-   "sources": [
-    "instagram:lukmanceonammodellaunch"
-   ],
-   "published": "2026-11-08T05:18:32.000Z",
-   "poster": "posters/ed2f96448ba0.jpg",
-   "first_seen": "2026-11-08T18:52:15.815752+05:30",
-   "last_seen": "2026-11-11T19:11:01.265371+05:30",
-   "class": "REJECTED",
-   "reason": "No casting/audition signal in text",
-   "info": {},
-   "contact": null,
-   "notified_class": null,
-   "scans": 4
-  },
-  {
-   "id": "9618a2045801",
-   "title": "Confidence in every step, grace in every moment✨ . . . . . . . . . . . . #modeling #aspiri",
-   "text": "Confidence in every step, grace in every moment✨\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n\n#modeling #aspiringmodel #grooming #modellaunch #modeljourney, modeling experience,lukmancemodelmanagement, lukmanceonammodellaunch, cat walk,lukmanceonammodellaunch 2026, onammodellaunch, grooming section, modeling field, modeling guidance, talents of kerala, talents, kerala models, Kozhikode models, models of kerala",
-   "urls": [
-    "https://www.instagram.com/p/DfeFnYYpvUy/"
-   ],
-   "sources": [
-    "instagram:lukmanceonammodellaunch"
-   ],
-   "published": "2026-11-08T06:20:37.000Z",
-   "poster": "posters/9618a2045801.jpg",
-   "first_seen": "2026-11-08T18:52:15.815752+05:30",
-   "last_seen": "2026-11-11T19:11:01.265371+05:30",
-   "class": "REJECTED",
-   "reason": "No casting/audition signal in text",
-   "info": {},
-   "contact": null,
-   "notified_class": null,
-   "scans": 4
-  },
-  {
-   "id": "76dd665ad1c9",
-   "title": "Grace in her style, charm in her presence, and beauty in every detail. ✨ . . . . . . . . .",
-   "text": "Grace in her style, charm in her presence, and beauty in every detail. ✨\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#modeljourney #grooming #modellaunch #modelling #aspiringmodel \nLukmancemodelmanagement, lukmanceonammodellaunch, onammodellaunch, onammodellaunch 2026,modeling experience, talents of kerala, kerala models, Kozhikode models, models of kerala, kerala talents, cat walk, modeling guidance",
-   "urls": [
-    "https://www.instagram.com/p/DfbkqUBSmJS/"
-   ],
-   "sources": [
-    "instagram:lukmanceonammodellaunch"
-   ],
-   "published": "2026-11-07T06:54:43.000Z",
-   "poster": "posters/76dd665ad1c9.jpg",
-   "first_seen": "2026-11-08T18:52:15.815752+05:30",
-   "last_seen": "2026-11-10T19:03:40.353829+05:30",
-   "class": "REJECTED",
-   "reason": "No casting/audition signal in text",
-   "info": {},
-   "contact": null,
-   "notified_class": null,
-   "scans": 3
-  },
-  {
-   "id": "082219ab1f7f",
-   "title": "HAPPY DIWALI 🪔 ✨✨✨✨ Brand new release for Diwali for @tvsjupiterofficial Cast @anshuharsha",
-   "text": "HAPPY DIWALI 🪔 ✨✨✨✨\nBrand new release for Diwali for @tvsjupiterofficial \nCast @anshuharshal \nProduction @lights_camera_digital \nCasting @indriyaproductions \n\n#adfilm #actor #castingdirector #indriyaproductions #twowheeler \n\nfilmmaking Diwali ad tvs jupiter\nCUSTOMETS make}plansinjadVvancey,",
-   "urls": [
-    "https://www.instagram.com/p/DfeJMeDRQX9/"
-   ],
-   "sources": [
-    "instagram:indriyaproductions"
-   ],
-   "published": "2026-11-08T06:49:11.000Z",
-   "poster": "posters/082219ab1f7f.jpg",
-   "first_seen": "2026-11-08T18:52:15.815752+05:30",
-   "last_seen": "2026-11-11T19:11:01.265371+05:30",
-   "class": "REJECTED",
-   "reason": "No child requirement found",
-   "info": {
-    "deadline": null
-   },
-   "contact": null,
-   "notified_class": null,
-   "scans": 4
-  },
-  {
-   "id": "b50b1bda0757",
-   "title": "🎬 കാസ്റ്റിംഗ് കോൾ | UM50 Panorama Studios & UMF അവതരിപ്പിക്കുന്ന, ഉണ്ണി മുകുന്ദൻ രചനയും സം",
-   "text": "🎬 കാസ്റ്റിംഗ് കോൾ | UM50\n\nPanorama Studios & UMF അവതരിപ്പിക്കുന്ന, ഉണ്ണി മുകുന്ദൻ രചനയും സംവിധാനവും നിർവഹിക്കുന്ന UM50 എന്ന ചിത്രത്തിലേക്ക് അഭിനേതാക്കളെ തേടുന്നു.\n\nആവശ്യമായ യോഗ്യതകൾ:\n\n🔹 പുരുഷന്മാർ\n🔹 സ്ക്രീൻ പ്രായം: 45–55 വയസ്സ്\n🔹 ഉയരം: 5 അടി 10 ഇഞ്ചും അതിൽ കൂടുതലും\n🔹 കരുത്തുറ്റതും പരുക്കൻ ലുക്കും ഉള്ള ശരീരപ്രകൃതി\n🔹 കായികക്ഷമതയും നല്ല ശാരീരികക്ഷമതയും ഉണ്ടായിരിക്കണം\n🔹 ശക്തമായ സ്ക്രീൻ പ്രസൻസും സങ്കീർണ്ണമായ കഥാപാത്രങ്ങളെ മികവോടെ അവതരിപ്പിക്കാനുള്ള അഭിനയശേഷിയും അഭികാമ്യം.\n\n📩 അപേക്ഷിക്കേണ്ട വിധം:\n\nനിങ്ങളുടെ പ്രൊഫൈലും ഫോട്ടോകളും താഴെ കാണുന്ന ഇമെയിൽ വിലാസത്തിലേക്ക് അയക്കുക.\n\n📧 22framesofficial@gmail.com\n\nഈ കഥാപാത്രത്തിന് അനുയോജ്യനായ ആരെയെങ്കിലും അറിയാമെങ്കിൽ ഈ അവസരം അവരിലേക്ക് ഷെയർ ചെയ്യൂ!\n\n#UM50 #CastingCall #MalayalamCinema #MalayalamCasting #PanoramaStudios UnniMukundan ActorAudition MCC\n.\n.\n.\n.\n.\n\n🎬 CASTING CALL | UM50\n\nPanorama Studios & UMF present UM50, written and directed by Unni Mukundan.\n\nWe are looking for talented male actors for an exciting opportunity!\n\nRequirements:\n🔹 Gender: Male\n🔹 Screen Age: 45–55 years\n🔹 Height: 5'10\" and above\n🔹 Tough, rugged, masculine and athletic appearance\n�\nPanoramA = UMF\n\nUMS0\n\nWRITTEN AND DIRECTED BY UNNI MUKUNDAN\n\nCASTING CALL\n\nCASTING FEl EN 7\n\nMALE\nSCREEN AGE : 45-55 YEARS\nHEIGHT: 5'10\" AND ABOVE\n\na\nPHYSICAL APPEARANCE: Mh\n\n+ TOUGH, RUGGED\n+ MASCULINE, ATHLETIC\n+ PHYSICALLY FIT.\n\n7 ooo Ei\nOTHER REQUIRMENTS: by Mt\n\nA COMPELLING PERFORMER\n\nWITH STRONG SCREEN PRESENCE,\nCAPABLE OF PORTRAYING\nLAYERED,\n\nNUANCED AND COMPLEX CHARACTERS.\n\nAPPLY NO!",
-   "urls": [
-    "https://www.instagram.com/p/DfZynUsTKnQ/"
-   ],
-   "sources": [
-    "instagram:malayalam_castingcalls"
-   ],
-   "published": "2026-11-06T14:11:56.000Z",
-   "poster": "posters/b50b1bda0757.jpg",
-   "first_seen": "2026-11-08T18:52:15.815752+05:30",
-   "last_seen": "2026-11-10T19:03:40.353829+05:30",
-   "class": "REJECTED",
-   "reason": "Age requirement does not fit",
-   "info": {
-    "deadline": null
-   },
-   "contact": "22framesofficial@gmail.com",
-   "notified_class": null,
-   "scans": 3
-  },
-  {
-   "id": "31fa9e42f2aa",
-   "title": "🎬 CASTING CALL – FEMALE MODEL / ACTOR Looking for a female model with good acting skills f",
-   "text": "🎬 CASTING CALL – FEMALE MODEL / ACTOR\n\nLooking for a female model with good acting skills for an upcoming advertisement shoot!\n\n✨ Requirements:\n\n- Screen Age: 25–30 years\n- Elegant appearance and good screen presence\n- Strong acting skills\n\n📍 Shoot Location: Perinthalmanna, Malappuram\n📅 Shoot Date: 3rd Week of November 2026\n⏳ Duration: One-Day Shoot\n\n📌 Location Preference:\nCandidates from the following districts are preferred:\n\n- Malappuram\n- Kozhikode\n- Palakkad\n- Thrissur\n\n📩 How to Apply?\n\nInterested candidates, please WhatsApp the following:\n\n📸 Recent photographs\n🎥 Acting videos / Performance videos\n\n📱 Contact / WhatsApp: +91 87148 06580\n.\n.\n.\n.\n.\n🎬 കാസ്റ്റിംഗ് കോൾ – മികച്ച അഭിനയശേഷിയുള്ള വനിതയെ ആവശ്യമുണ്ട്\n\nവരാനിരിക്കുന്ന ഒരു പരസ്യ ചിത്രീകരണത്തിലേക്ക് മികച്ച അഭിനയശേഷിയുള്ള വനിതാ മോഡലിനെ ആവശ്യമുണ്ട്!\n\n✨ ആവശ്യമായ യോഗ്യതകൾ:\n\n- സ്ക്രീൻ ഏജ്: 25–30 വയസ്സ്\n- ആകർഷകവും എലഗന്റുമായ രൂപഭംഗി\n- മികച്ച അഭിനയശേഷിയും സ്ക്രീൻ പ്രസൻസും ഉണ്ടായിരിക്കണം\n\n📍 ഷൂട്ട് ലൊക്കേഷൻ: പെരിന്തൽമണ്ണ, മലപ്പുറം\n📅 ഷൂട്ട് തീയതി: 2026 നവംബർ മൂന്നാം വാരം\n⏳ ഷൂട്ട് ദൈർഘ്യം: ഒരു ദിവസം\n\n📌 മുൻഗണന നൽകുന്ന ജില്ലകൾ:\n\nതാഴെ പറയുന്ന ജില്ലകളിൽ നിന്നുള്ളവർക്ക് മുൻഗണന നൽകുന്നതാണ്:\n\n- മലപ്പുറം\n- കോഴിക്കോട്\n- പാലക്കാട്\n- തൃശ്ശൂർ\n\n📩 എങ്ങനെ അപേക്ഷിക്കാം?\n\nതാൽപര്യമുള്�\nCASTING CALL\n\nFemale\nModel / Actor\n\nWanted for an upcoming advertisement shoot\n\nREQUIREMENTS\n01 Screen Age: 25-30 years\n02 Elegant appearance and good screen presence\n\n03 Strong acting skills\n\nSHOOT LOCATION SHOOT DATE DURATION\n\nPerinthalmanna, 3rd Week of One-Day\nMalappuram November 2026 Shoot\n\nPREFERRED DISTRICTS\n\nMalappuram Kozhikode Palakkad Thrissur\n\nHOW To APPLY\n\nWhatsApp your recent photographs and acting / performance\nvideos to:\n\n+91 87148 06580",
-   "urls": [
-    "https://www.instagram.com/p/Dfb_N2szbw9/"
-   ],
-   "sources": [
-    "instagram:malayalam_castingcalls"
-   ],
-   "published": "2026-11-07T10:40:19.000Z",
-   "poster": "posters/31fa9e42f2aa.jpg",
-   "first_seen": "2026-11-08T18:52:15.815752+05:30",
-   "last_seen": "2026-11-09T19:12:34.673937+05:30",
-   "class": "REJECTED",
-   "reason": "Age requirement does not fit",
-   "info": {
-    "deadline": null
-   },
-   "contact": "+91 87148 06580",
-   "notified_class": null,
-   "scans": 2
-  },
-  {
-   "id": "386da55091df",
-   "title": "Casting call alert . Anywhere from south India",
-   "text": "Casting call alert . Anywhere from south India\nLOOKING FOR TAMIL SPEAKING\n\nBOYS|| 7-9 year old\n\nWhatsApp to 62823 01840\n(© CASTMEPERFECT",
-   "urls": [
-    "https://www.instagram.com/p/DfbXW6zM-iY/"
-   ],
-   "sources": [
-    "instagram:castmeperfect"
-   ],
-   "published": "2026-11-07T04:51:49.000Z",
-   "poster": "posters/386da55091df.jpg",
-   "first_seen": "2026-11-08T18:52:15.815752+05:30",
-   "last_seen": "2026-11-10T19:03:40.353829+05:30",
-   "class": "REJECTED",
-   "reason": "Boys only",
-   "info": {
-    "deadline": null
-   },
-   "contact": "62823 01840",
-   "notified_class": null,
-   "scans": 3
-  },
-  {
-   "id": "848ba6042023",
-   "title": "Happy Diwali 🪔",
-   "text": "Happy Diwali 🪔\nA little sparkle,\na lot of love, and endless\nblessings.\n\nNAVARASA\n\nFILMS\n\nA-<af",
-   "urls": [
-    "https://www.instagram.com/p/DfeBpQckeoS/"
-   ],
-   "sources": [
-    "instagram:navarasa.films"
-   ],
-   "published": "2026-11-08T05:39:30.000Z",
-   "poster": "posters/848ba6042023.jpg",
-   "first_seen": "2026-11-08T18:52:15.815752+05:30",
-   "last_seen": "2026-11-11T19:11:01.265371+05:30",
-   "class": "REJECTED",
-   "reason": "No casting/audition signal in text",
-   "info": {},
-   "contact": null,
-   "notified_class": null,
-   "scans": 4
-  },
-  {
-   "id": "19247df13174",
-   "title": "✨ Lighting up hearts, spreading smiles, and celebrating the joy of togetherness! 🪔❤️ May t",
-   "text": "✨ Lighting up hearts, spreading smiles, and celebrating the joy of togetherness! 🪔❤️\n\nMay this Diwali fill your homes with happiness, your lives with prosperity, and every moment with beautiful memories.\n\nWishing everyone a bright and beautiful Happy Diwali! ✨\n\n#HappyDiwali #Diwali2026 #FestivalOfLights #ARKProductions #ARKOriginals #ARKToursAndTravels #DiwaliCelebration",
-   "urls": [
-    "https://www.instagram.com/p/DfdeT5FxcBs/"
-   ],
-   "sources": [
-    "instagram:arkoriginals.in"
-   ],
-   "published": "2026-11-08T00:30:07.000Z",
-   "poster": "posters/19247df13174.jpg",
-   "first_seen": "2026-11-08T18:52:15.815752+05:30",
-   "last_seen": "2026-11-11T19:11:01.265371+05:30",
-   "class": "REJECTED",
-   "reason": "No casting/audition signal in text",
-   "info": {},
-   "contact": null,
-   "notified_class": null,
-   "scans": 4
-  },
-  {
-   "id": "edc5e59ecef2",
-   "title": "🎬 CASTING CALL | UM50 Panorama Studios & UMF present UM50, written and directed by Unni Mu",
-   "text": "🎬 CASTING CALL | UM50\n\nPanorama Studios & UMF present UM50, written and directed by Unni Mukundan.\n\nWe are looking for talented female actors for an exciting opportunity!\n\nCasting Requirements:\n🔹 Gender: Female\n🔹 Screen Age: 20–26 years\n🔹 Height: 5'3\" – 5'6\"\n\nPhysical Appearance:\n✨ Natural and effortless screen presence\n✨ Naturally curly hair preferred\n✨ Wheatish / lighter skin tone\n\nOther Requirements:\nPerformers who bring authenticity, individuality and a distinctive screen presence to the character are preferred.\n\n📩 How to Apply:\n\nSend your profile and recent photographs to:\n\n📧 22framesofficial@gmail.com\n\nKnow someone who fits this role? Share this opportunity with them!\n\n#UM50 #CastingCall #MalayalamCinema #MalayalamCasting #PanoramaStudios UnniMukundan FemaleCasting ActorAudition MCC\n.\n.\n.\n.\n.\n.\n🎬 കാസ്റ്റിംഗ് കോൾ | UM50\n\nPanorama Studios & UMF അവതരിപ്പിക്കുന്ന, ഉണ്ണി മുകുന്ദൻ രചനയും സംവിധാനവും നിർവഹിക്കുന്ന UM50 എന്ന ചിത്രത്തിലേക്ക് അഭിനേത്രികളെ തേടുന്നു.\n\nകാസ്റ്റിംഗ് ആവശ്യകതകൾ:\n\n🔹 സ്ത്രീകൾ\n🔹 സ്ക്രീൻ പ്രായം: 20–26 വയസ്സ്\n🔹 ഉയരം: 5 അടി 3 ഇഞ്ച് മുതൽ 5 അടി 6 ഇഞ്ച് വരെ\n\nശാരീരിക പ്രത്യേകതകൾ:\n\n✨ സ്വാഭാവികമായ സ്ക്രീൻ പ്രസൻസ്\n✨ സ്വാഭാവികമായി ചുരുണ്ട മുടിയുള്ളവർക്ക് മുൻഗണന\n✨ ഗോതമ്പ് നിറം മുതൽ ഇളം നിറം വരെയുള്ളവർക്ക് മുൻഗണന\n\nമറ്റ് യോഗ്യതകൾ:\n\nകഥാപാത്രത്തിന് സ്വാഭാവികതയും തനതായ വ്യക്തിത്വവും വേറിട്ട സ്ക്രീൻ പ്രസൻസും നൽകാൻ കഴിയുന്\nPanoramA UMP\n\nUMSB50\n\nWRITTEN AND DIRECTED BY UNNI MUKUNDAN\n\nCASTING CALL\n\nCASTING REQUIREMENT: //\n\nFEMALE\nSCREEN AGE : 20 - 26\nHEIGHT: 5'3\" TO 5'6\"\n\nPHYSICAL APPEARANCE: 7 Mt\n\n+ NATURAL, EFFORTLESS SCREEN PRESENCE.\n* NATURALLY CURLY HAIR PREFERRED.\n+ WHEATISH / LIGHTER SKIN TONE.\n\nOTHER REQUIRMENTS: WY //\n\nPREFERENCE FOR PERFORMERS WHO BRING\nAUTHENTICITY, INDIVIDUALITY AND A\nDISTINCTIVE SCREEN PRESENCE TO THE\nCHARACTER.\n\nAPPLY NOW\n\nEMAIL- 22FRAMESOFFICIAL@GMAIL.COM.\n\nRow",
-   "urls": [
-    "https://www.instagram.com/p/DfcA4YlTxzP/"
-   ],
-   "sources": [
-    "instagram:malayalam_castingcalls"
-   ],
-   "published": "2026-11-07T10:56:03.000Z",
-   "poster": "posters/edc5e59ecef2.jpg",
-   "first_seen": "2026-11-08T18:52:15.815752+05:30",
-   "last_seen": "2026-11-10T19:03:40.353829+05:30",
-   "class": "REJECTED",
-   "reason": "Age requirement does not fit",
-   "info": {
-    "deadline": null
-   },
-   "contact": "22framesofficial@gmail.com, 22FRAMESOFFICIAL@GMAIL.COM.",
-   "notified_class": null,
-   "scans": 3
-  },
-  {
-   "id": "3ce9254808f8",
-   "title": "🎬 Lights, Camera, Little Stars! Does your child love being in front of the camera? Here’s ",
-   "text": "🎬 Lights, Camera, Little Stars!\n\nDoes your child love being in front of the camera? Here’s a chance to explore exciting opportunities with THE CAST CO.\n\nFrom fashion shoots to e-commerce campaigns, there’s a world of possibilities waiting!\n\n✨ Photoshoots\n✨ Modelling Portfolios\n✨ Brand Campaigns\n✨ TV Commercials\n✨ Print & Catalogue Shoots\n\n👶 Age Group: 1 Month – 18 Years\n\n📩 DM US TO REGISTER!\n\nTHE CAST CO. – Where Every Click Creates an Opportunity!\n\n#TheCastCo #KidsCastingCall #KidsModels #BrandShoots #LittleStars",
-   "urls": [
-    "https://www.instagram.com/p/DfZZeA7N3q5/"
-   ],
-   "sources": [
-    "hashtag:#tag"
-   ],
-   "published": "2026-11-06T10:32:12.000Z",
-   "poster": "posters/3ce9254808f8.jpg",
-   "first_seen": "2026-11-08T18:52:15.815752+05:30",
-   "last_seen": "2026-11-08T18:52:15.815752+05:30",
-   "class": "NEEDS REVIEW",
-   "reason": "Possibly relevant but age unclear, location unclear",
-   "info": {
-    "deadline": null,
-    "gender": "any",
-    "location": null,
-    "type": "tv"
-   },
-   "contact": null,
-   "notified_class": "NEEDS REVIEW",
-   "scans": 1
   }
  ]
 }
