@@ -1,26 +1,6 @@
 {
- "generated": "2026-12-30T01:46:00.994659+05:30",
+ "generated": "2026-12-31T04:50:50.576510+05:30",
  "scans": [
-  {
-   "time": "2026-11-29T01:56:21.845036+05:30",
-   "sources": {
-    "instagram": {
-     "ok": true,
-     "count": 15
-    },
-    "hashtags": {
-     "ok": true,
-     "count": 50
-    },
-    "search": {
-     "ok": true,
-     "count": 0
-    }
-   },
-   "new": 9,
-   "emailed": true,
-   "health": "ok"
-  },
   {
    "time": "2026-11-30T02:16:10.399310+05:30",
    "sources": {
@@ -600,9 +580,119 @@
    "new": 10,
    "emailed": true,
    "health": "ok"
+  },
+  {
+   "time": "2026-12-31T04:50:50.576510+05:30",
+   "sources": {
+    "instagram": {
+     "ok": true,
+     "count": 19
+    },
+    "hashtags": {
+     "ok": true,
+     "count": 34
+    },
+    "search": {
+     "ok": true,
+     "count": 0
+    }
+   },
+   "new": 4,
+   "emailed": false,
+   "health": "ok"
   }
  ],
  "opps": [
+  {
+   "id": "d28bb790d5d4",
+   "title": "Officially the last shoot of the year #2026 😇 #gratitude #grateful #behindthescenes . . . ",
+   "text": "Officially the last shoot of the year #2026 😇\n#gratitude #grateful #behindthescenes \n.\n.\n.\n.\n.\n#harharmahadev🙏🌿🕉️",
+   "urls": [
+    "https://www.instagram.com/p/DhkDhTSiN_p/"
+   ],
+   "sources": [
+    "instagram:spotlightready_aries"
+   ],
+   "published": "2026-12-30T06:55:37.000Z",
+   "poster": "posters/d28bb790d5d4.jpg",
+   "first_seen": "2026-12-31T04:50:50.576510+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
+   "class": "REJECTED",
+   "reason": "No casting/audition signal in text",
+   "info": {},
+   "contact": null,
+   "notified_class": null,
+   "scans": 1
+  },
+  {
+   "id": "43a24b7392d0",
+   "title": "New release for @wearecult 2/5 Films Cast Nevin. #actor #adfilm #filmmaking #shootday #cas",
+   "text": "New release for @wearecult  2/5 Films\nCast Nevin.\n\n#actor #adfilm #filmmaking #shootday #castingdirector fitness brand brandfilm",
+   "urls": [
+    "https://www.instagram.com/p/DhknYafhWfm/"
+   ],
+   "sources": [
+    "instagram:indriyaproductions"
+   ],
+   "published": "2026-12-30T12:09:04.000Z",
+   "poster": "posters/43a24b7392d0.jpg",
+   "first_seen": "2026-12-31T04:50:50.576510+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
+   "class": "REJECTED",
+   "reason": "No child requirement found",
+   "info": {
+    "deadline": null
+   },
+   "contact": null,
+   "notified_class": null,
+   "scans": 1
+  },
+  {
+   "id": "49089f39426a",
+   "title": "DUBAI 🇦🇪 Team SHARAF U DHEEN 56 is looking for talented faces for an upcoming Malayalam fe",
+   "text": "DUBAI 🇦🇪 Team SHARAF U DHEEN 56 is looking for talented faces for an upcoming Malayalam feature film.\n\n🎭 Age Limit: 20–60 Years\n📍 Location: Dubai, UAE\n\nIf you have the passion and confidence to be in front of the camera, this could be your opportunity!\n\n📩 Send Your Photos & Details:\n📞 +971 509583662\n✉️ 56.sharafudheen@gmail.com\n\n📅 Last Date: 4th January 2027\n\nYour face could be part of our next story. 🎥\n\nSHARAF U DHEEN 56\nA Vijish Jose Film\n\n#Sharafudheen56 #CastingCall #DubaiCasting #malayalammoviecasting #UAEAuditions\nCen? |\n\nദ്ിുല്॥ി॥ Mawémanigim\nAOD 0100) നി്‌\n\n811010 ॥॥4041\nMS] 90000 08101?\nACE LIMIT 21-08\n\nEND YOUR PHOTOS & DETAI\n+971 509583662\n\n56.sharafudheen@gmail.com\n\nEND DATE 047 JAN 2027 =\nള്ളി\n\n1 CASTING |\n\nss\nZz\n\nESET\n\n1\n3",
+   "urls": [
+    "https://www.instagram.com/p/DhgLjixNiDe/"
+   ],
+   "sources": [
+    "hashtag:#tag"
+   ],
+   "published": "2026-12-28T18:47:25.000Z",
+   "poster": "posters/49089f39426a.jpg",
+   "first_seen": "2026-12-31T04:50:50.576510+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
+   "class": "REJECTED",
+   "reason": "Age requirement does not fit",
+   "info": {
+    "deadline": "2027-01-04"
+   },
+   "contact": "56.sharafudheen@gmail.com, 90000 08101",
+   "notified_class": null,
+   "scans": 1
+  },
+  {
+   "id": "e3e875f41cc4",
+   "title": "THE PREMIER PADMINII – CASTING CALL! We’re looking for actors, fresh faces and talented pe",
+   "text": "THE PREMIER PADMINII – CASTING CALL! \n\nWe’re looking for actors, fresh faces and talented performers for our upcoming projects.\n\nAll genders welcome\nNo age restrictions\nNo experience? No problem. New faces are welcome!\n\nWant to be part of something exciting?\n\nSend us your profile, photographs and a short introduction video on WhatsApp.\n\nWhatsApp: +91 96333 33155\n\n#ThePremierPadminii #CastingCall #Auditions #MalayalamCinema #NewFaces ActorsWanted KeralaCasting FilmOpportunities\nFACTORS / SUPPORTING ROLES / NEW FACES\nNO AGE RESTRICTIONS.\n\nIN] ER (ESTE! 017,",
+   "urls": [
+    "https://www.instagram.com/p/Dhh9xU2JLq3/"
+   ],
+   "sources": [
+    "hashtag:#tag"
+   ],
+   "published": "2026-12-29T11:31:59.000Z",
+   "poster": "posters/e3e875f41cc4.jpg",
+   "first_seen": "2026-12-31T04:50:50.576510+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
+   "class": "REJECTED",
+   "reason": "No child requirement found",
+   "info": {
+    "deadline": null
+   },
+   "contact": "+91 96333 33155",
+   "notified_class": null,
+   "scans": 2
+  },
   {
    "id": "c1033a43da34",
    "title": "Grace in every detail. ✨ A serene blend of elegance and timeless style. DM us for enquirie",
@@ -616,13 +706,13 @@
    "published": "2026-12-29T12:49:18.000Z",
    "poster": "posters/c1033a43da34.jpg",
    "first_seen": "2026-12-30T01:46:00.994659+05:30",
-   "last_seen": "2026-12-30T01:46:00.994659+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
    "class": "REJECTED",
    "reason": "No casting/audition signal in text",
    "info": {},
    "contact": null,
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   {
    "id": "791517d2da2a",
@@ -637,20 +727,21 @@
    "published": "2026-12-29T13:06:53.000Z",
    "poster": "posters/791517d2da2a.jpg",
    "first_seen": "2026-12-30T01:46:00.994659+05:30",
-   "last_seen": "2026-12-30T01:46:00.994659+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
    "class": "REJECTED",
    "reason": "No casting/audition signal in text",
    "info": {},
    "contact": null,
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   {
    "id": "05f12a56478c",
    "title": "KERALA MODELS, THIS IS YOUR OPPORTUNITY! Your next modelling opportunity could be just one",
    "text": "KERALA MODELS, THIS IS YOUR OPPORTUNITY!\n\nYour next modelling opportunity could be just one application away! ✨\n\nLUKMANCE MODEL MANAGEMENT, in association with GRAND HYATT KOCHI, is inviting fresh faces and experienced models for an upcoming premium Fashion & Lifestyle Shoot.\n\nWe are looking for:\n\n Male Models: 20–30 years\n Female Models: 20–30 years\n Female Models: 24–30 years\n Kids – Girls: 6–12 years\n Kids – Boys: 6–12 years\n\n📍 Location: Grand Hyatt, Kochi\n📅 Shoot: First week of January 2027\n🎬 Duration: Two-day shoot\n\nKerala-based models preferred.\n\nHOW TO APPLY?\n\nInterested models can send their:\n\n- Portfolio\n- Recent photographs\n- Name and age\n- Location and contact details\n\n📲 WhatsApp: 99954 33007\n\nWhether you're an aspiring model or already have experience, this could be your chance to be part of a premium fashion production.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#LukmanceModelManagement #CastingCallKerala #KeralaModels #KochiCastingCall #ModelAuditionKerala ModelsWanted,MaleModels, FemaleModels KidsModels, FashionShoot,KochiModels ModelingOpportunity\n®\nLukmance\n\nmodel management\n\nIN ASSOCIATION WITH\n\nGRAND|HYATT\n\nKOCHI\n\nLUKMANCE\n\nCASTING CALL\n\nMODELS FOR A PREMIUM FASHION & LIFESTYLE SHOOT\n\nKERALA-BASED MODELS PREFERRED\n\nMALE MODELS | FEMALE MODELS | FEMALE MODELS രം KIDS GIRLS ' KIDS BOYS\n20-30 20-30 24-30 6-12 6-12\nSHOOT:\nFIRST WEEK OF wher ൫9 GRAND HYATT\nJANUARY 2027 KOCHI\n\nAPPLY NOW\nSend your portfolio / photos / details to\n\n© 99954 33007",
    "urls": [
-    "https://www.instagram.com/p/DhiA2W8SzaT/"
+    "https://www.instagram.com/p/DhiA2W8SzaT/",
+    "https://www.instagram.com/p/Dhj6x1NSC6C/"
    ],
    "sources": [
     "instagram:lukmancemodelmanagement",
@@ -659,7 +750,7 @@
    "published": "2026-12-29T11:52:22.000Z",
    "poster": "posters/05f12a56478c.jpg",
    "first_seen": "2026-12-30T01:46:00.994659+05:30",
-   "last_seen": "2026-12-30T01:46:00.994659+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
    "class": "NEEDS REVIEW",
    "reason": "Kid role mentioned but stated ages may not fit",
    "info": {
@@ -667,7 +758,7 @@
    },
    "contact": "99954 33007",
    "notified_class": "NEEDS REVIEW",
-   "scans": 2
+   "scans": 3
   },
   {
    "id": "b37561b21a5b",
@@ -682,7 +773,7 @@
    "published": "2026-12-29T17:37:47.000Z",
    "poster": "posters/b37561b21a5b.jpg",
    "first_seen": "2026-12-30T01:46:00.994659+05:30",
-   "last_seen": "2026-12-30T01:46:00.994659+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
    "class": "REJECTED",
    "reason": "Age requirement does not fit",
    "info": {
@@ -690,7 +781,7 @@
    },
    "contact": "6222466227",
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   {
    "id": "04319274c95c",
@@ -705,13 +796,13 @@
    "published": "2026-12-29T12:36:59.000Z",
    "poster": "posters/04319274c95c.jpg",
    "first_seen": "2026-12-30T01:46:00.994659+05:30",
-   "last_seen": "2026-12-30T01:46:00.994659+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
    "class": "REJECTED",
    "reason": "No casting/audition signal in text",
    "info": {},
    "contact": null,
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   {
    "id": "d4ee850122a8",
@@ -752,7 +843,7 @@
    "published": "2026-12-28T13:24:58.000Z",
    "poster": "posters/4377d6068065.jpg",
    "first_seen": "2026-12-30T01:46:00.994659+05:30",
-   "last_seen": "2026-12-30T01:46:00.994659+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
    "class": "REJECTED",
    "reason": "Age requirement does not fit",
    "info": {
@@ -760,7 +851,7 @@
    },
    "contact": null,
    "notified_class": null,
-   "scans": 1
+   "scans": 2
   },
   {
    "id": "d3f3cf95c908",
@@ -844,13 +935,13 @@
    "published": "2026-12-27T14:19:15.000Z",
    "poster": "posters/558cb0b72201.jpg",
    "first_seen": "2026-12-29T04:20:30.455144+05:30",
-   "last_seen": "2026-12-30T01:46:00.994659+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
    "class": "REJECTED",
    "reason": "No casting/audition signal in text",
    "info": {},
    "contact": null,
    "notified_class": null,
-   "scans": 2
+   "scans": 3
   },
   {
    "id": "7d3048785b23",
@@ -865,13 +956,13 @@
    "published": "2026-12-27T14:21:55.000Z",
    "poster": "posters/7d3048785b23.jpg",
    "first_seen": "2026-12-29T04:20:30.455144+05:30",
-   "last_seen": "2026-12-30T01:46:00.994659+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
    "class": "REJECTED",
    "reason": "No casting/audition signal in text",
    "info": {},
    "contact": null,
    "notified_class": null,
-   "scans": 2
+   "scans": 3
   },
   {
    "id": "67408036221e",
@@ -886,13 +977,13 @@
    "published": "2026-12-27T14:17:36.000Z",
    "poster": "posters/67408036221e.jpg",
    "first_seen": "2026-12-29T04:20:30.455144+05:30",
-   "last_seen": "2026-12-30T01:46:00.994659+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
    "class": "REJECTED",
    "reason": "No casting/audition signal in text",
    "info": {},
    "contact": null,
    "notified_class": null,
-   "scans": 2
+   "scans": 3
   },
   {
    "id": "b15f7212fdfc",
@@ -907,7 +998,7 @@
    "published": "2026-12-28T13:08:55.000Z",
    "poster": "posters/b15f7212fdfc.jpg",
    "first_seen": "2026-12-29T04:20:30.455144+05:30",
-   "last_seen": "2026-12-30T01:46:00.994659+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
    "class": "REJECTED",
    "reason": "Age requirement does not fit",
    "info": {
@@ -915,7 +1006,7 @@
    },
    "contact": "8921228632",
    "notified_class": null,
-   "scans": 2
+   "scans": 3
   },
   {
    "id": "6b09d07de13a",
@@ -930,7 +1021,7 @@
    "published": "2026-12-28T16:00:46.000Z",
    "poster": "posters/6b09d07de13a.jpg",
    "first_seen": "2026-12-29T04:20:30.455144+05:30",
-   "last_seen": "2026-12-30T01:46:00.994659+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
    "class": "REJECTED",
    "reason": "Age requirement does not fit",
    "info": {
@@ -938,7 +1029,7 @@
    },
    "contact": "9778508787",
    "notified_class": null,
-   "scans": 2
+   "scans": 3
   },
   {
    "id": "ec2b2110207b",
@@ -953,7 +1044,7 @@
    "published": "2026-12-28T14:15:48.000Z",
    "poster": "posters/ec2b2110207b.jpg",
    "first_seen": "2026-12-29T04:20:30.455144+05:30",
-   "last_seen": "2026-12-30T01:46:00.994659+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
    "class": "REJECTED",
    "reason": "Age requirement does not fit",
    "info": {
@@ -961,7 +1052,7 @@
    },
    "contact": "56.sharafudheen@gmail.com",
    "notified_class": null,
-   "scans": 2
+   "scans": 3
   },
   {
    "id": "5232b87af123",
@@ -999,7 +1090,7 @@
    "published": "2026-12-27T10:42:52.000Z",
    "poster": "posters/615453cc1777.jpg",
    "first_seen": "2026-12-27T23:40:21.094179+05:30",
-   "last_seen": "2026-12-30T01:46:00.994659+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
    "class": "REJECTED",
    "reason": "No child requirement found",
    "info": {
@@ -1007,7 +1098,7 @@
    },
    "contact": null,
    "notified_class": null,
-   "scans": 3
+   "scans": 4
   },
   {
    "id": "bb6de7a241b4",
@@ -1023,7 +1114,7 @@
    "published": "2026-12-27T04:30:00.000Z",
    "poster": "posters/bb6de7a241b4.jpg",
    "first_seen": "2026-12-27T23:40:21.094179+05:30",
-   "last_seen": "2026-12-30T01:46:00.994659+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
    "class": "REJECTED",
    "reason": "Age requirement does not fit",
    "info": {
@@ -1031,7 +1122,7 @@
    },
    "contact": "8075124946, Evorafilmz@gmail.com",
    "notified_class": null,
-   "scans": 4
+   "scans": 5
   },
   {
    "id": "3d11d6aa5319",
@@ -1046,7 +1137,7 @@
    "published": "2026-12-27T10:07:01.000Z",
    "poster": "posters/3d11d6aa5319.jpg",
    "first_seen": "2026-12-27T23:40:21.094179+05:30",
-   "last_seen": "2026-12-30T01:46:00.994659+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
    "class": "REJECTED",
    "reason": "No child requirement found",
    "info": {
@@ -1054,7 +1145,7 @@
    },
    "contact": null,
    "notified_class": null,
-   "scans": 3
+   "scans": 4
   },
   {
    "id": "579497db59c4",
@@ -1681,7 +1772,7 @@
    "published": "2026-12-23T11:45:38.000Z",
    "poster": "posters/12f8c2b46b11.jpg",
    "first_seen": "2026-12-24T00:42:52.769534+05:30",
-   "last_seen": "2026-12-30T01:46:00.994659+05:30",
+   "last_seen": "2026-12-31T04:50:50.576510+05:30",
    "class": "NEEDS REVIEW",
    "reason": "Kid role mentioned but stated ages may not fit",
    "info": {
@@ -1689,7 +1780,7 @@
    },
    "contact": "+91 98462 82287",
    "notified_class": "NEEDS REVIEW",
-   "scans": 5
+   "scans": 6
   },
   {
    "id": "725af71245ad",
@@ -10523,160 +10614,6 @@
    "contact": null,
    "notified_class": null,
    "scans": 10
-  },
-  {
-   "id": "afc955824fb1",
-   "title": "Casting Call: Upcoming Malayalam Short Film 🎥✨ Looking for natural and talented actors for",
-   "text": "Casting Call: Upcoming Malayalam Short Film 🎥✨\n\n Looking for natural and talented actors for an upcoming Malayalam short film project!\n\n​🔹 Female Character: \nAge 42 – 52 years (Natural acting skills)\n\n🔹 Child Artist: \nAge 8 years (Natural acting skills)\n\n​How to Apply:\n\nSend 2 full-size photos and a 1-minute self-introduction video to:\n\n📞 Contact: +91 9747904736\n\n⏳ Last Date: November 20, 2026\n.\n.\n.\n.\n.\n.\nകാസ്റ്റിംഗ് കോൾ: മലയാളം ഷോർട്ട് ഫിലിം 🎬✨\n \nഒരു പുതിയ മലയാളം ഷോർട്ട് ഫിലിമിലേക്ക് മികച്ച അഭിനയമികവുള്ള അഭിനേതാക്കളെ തേടുന്നു!\n \n📌 ആവശ്യമുള്ള കഥാപാത്രങ്ങൾ:\n\nസ്ത്രീ കഥാപാത്രം: പ്രായം 42 – 52 വയസ്സ് (സ്വാഭാവിക അഭിനയശേഷി)\n \nകുട്ടി: പ്രായം 8 വയസ്സ് (സ്വാഭാവിക അഭിനയശേഷി)\n \nരണ്ട് ഫുൾ സൈസ് ഫോട്ടോകളും, ഒരു മിനിറ്റ് സെൽഫ് ഇൻട്രൊഡക്ഷൻ വീഡിയോയും നവംബർ 20-ന് മുൻപായി അയക്കുക.\n \n📞 9747904736\n\n​#CastingCall #MalayalamShortFilm #Mollywood #AuditionAlert #KeralaActors ChildArtist\nകാന്റ്റിംഗ്‌ കോള്‍\n\nഒരു പുതിയ മലയാള ഷോട്ട്‌ ഫിലിമിലേക്ക്‌\n\n_ മിക അമിനയമികവുളള\ny അഭിനേതാക്കളെ തടുന്നു\n\n, ൫ സ്ത്രി കഥാപാത്രം:\nപ്രായം 42 - 52 amy.\nസ്വാദാവിക അഭിനയശേഷി\n\n1) വയസ്റ്‌,\nസ്വാഭാവിക അദിനയശേ\n\nin +\n\nഅപേക്ഷകര്‍ ശ്രഖിക്കാന്‍: 4\n@ ങു ഫുള്‍ സൈസ്‌ ഫോട്ടോകള്‍\n൫ രു മിനിറ്റ്‌ സെല്‍ഫ്‌ ഉ൯ട്രോഡക്ഷന്‍ വിഡിയോ\nബന്ധപെടേണ്ട നമ്പറുകള്‍:\n9747904736 നമ്പര്‍:\n൫ അവസാന തീയതി: 2026 നവംബര്‍ 20 (7\na) ണ്മ = te al",
-   "urls": [
-    "https://www.instagram.com/p/DfwjiUVTkD1/"
-   ],
-   "sources": [
-    "instagram:malayalam_castingcalls"
-   ],
-   "published": "2026-11-15T10:25:49.000Z",
-   "poster": "posters/afc955824fb1.jpg",
-   "first_seen": "2026-11-16T00:30:43.463185+05:30",
-   "last_seen": "2026-11-19T02:16:54.949565+05:30",
-   "class": "NEEDS REVIEW",
-   "reason": "Kid role mentioned but stated ages may not fit",
-   "info": {
-    "deadline": "2026-11-20"
-   },
-   "contact": "+91 9747904736, 9747904736",
-   "notified_class": "NEEDS REVIEW",
-   "scans": 4
-  },
-  {
-   "id": "579e6089dfa8",
-   "title": "CASTING CALL REQUIREMENT: 3 BOYS AGE: 20–26 YEARS HOW TO APPLY? Send the following details",
-   "text": "CASTING CALL\n\nREQUIREMENT: 3 BOYS\nAGE: 20–26 YEARS\n\nHOW TO APPLY?\n\nSend the following details:\n\n- Biodata\n- Recent photographs (Unedited / No Makeup)\n- Self-introduction video (Maximum 1 minute)\n\nEMAIL: odiosmovie@gmail.com\n\nCONTACT: +91 9108446799\n\n#castingcall #audition #malayalamcinema\nSEND BIODATA, PHOTOS (UNEDITED/ NO MAKEUP)\nSELF INTRODUCTION VIDEO (MAX. | MINUTE)\n\nഗ്‌ EMAIL - ODIOSMOVIE@GMAIL.COM\nനും,\nന +91 9108446799",
-   "urls": [
-    "https://www.instagram.com/p/Dfuj3jMz4y4/"
-   ],
-   "sources": [
-    "instagram:malayalam_castingcalls"
-   ],
-   "published": "2026-11-14T15:46:49.000Z",
-   "poster": "posters/579e6089dfa8.jpg",
-   "first_seen": "2026-11-16T00:30:43.463185+05:30",
-   "last_seen": "2026-11-18T02:41:43.487971+05:30",
-   "class": "REJECTED",
-   "reason": "Boys only",
-   "info": {
-    "deadline": null
-   },
-   "contact": "odiosmovie@gmail.com, +91 9108446799, ODIOSMOVIE@GMAIL.COM",
-   "notified_class": null,
-   "scans": 3
-  },
-  {
-   "id": "e8780bee7266",
-   "title": "A traditional look with a touch of class! ✨🤍 . . . . . . . . . . . . #onammodelllaunch #tr",
-   "text": "A traditional look with a touch of class! ✨🤍\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#onammodelllaunch #traditional #modeling #modeljourney #modelllaunch\nLukmancemodelmanagement, lukmanceonammodelllaunch, lukmanceonammodelllaunch 2026, aspiring models, modeling experience, grooming, transformation",
-   "urls": [
-    "https://www.instagram.com/p/Dfwdr-FSdwI/",
-    "https://www.instagram.com/p/DfysBnuy-NI/",
-    "https://www.instagram.com/p/DfylU7XyWUr/",
-    "https://www.instagram.com/p/DfyhoSFSqJD/"
-   ],
-   "sources": [
-    "instagram:lukmanceonammodellaunch"
-   ],
-   "published": "2026-11-15T09:31:51.000Z",
-   "poster": "posters/e8780bee7266.jpg",
-   "first_seen": "2026-11-16T00:30:43.463185+05:30",
-   "last_seen": "2026-11-18T02:41:43.487971+05:30",
-   "class": "REJECTED",
-   "reason": "No casting/audition signal in text",
-   "info": {},
-   "contact": null,
-   "notified_class": null,
-   "scans": 6
-  },
-  {
-   "id": "e51d6fb30653",
-   "title": "A beautiful traditional look with simple style! ✨🤍 . . . . . . . . . . . . . #onammodellla",
-   "text": "A beautiful traditional look with simple style! ✨🤍\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#onammodelllaunch #traditional #modeling #modeljourney #modelllaunch\nLukmancemodelmanagement, lukmanceonammodelllaunch, lukmanceonammodelllaunch 2026, aspiring models, modeling experience, grooming, transformation\nane സ്സ\n10 ടി iy wreers ()\\\\\\|\nയി കി \\\n\nLukmance\n\n| കൂര!\nOS",
-   "urls": [
-    "https://www.instagram.com/p/DfwmU_MyyXv/"
-   ],
-   "sources": [
-    "instagram:lukmanceonammodellaunch"
-   ],
-   "published": "2026-11-15T10:47:35.000Z",
-   "poster": "posters/e51d6fb30653.jpg",
-   "first_seen": "2026-11-16T00:30:43.463185+05:30",
-   "last_seen": "2026-11-17T03:54:55.269589+05:30",
-   "class": "REJECTED",
-   "reason": "No casting/audition signal in text",
-   "info": {},
-   "contact": null,
-   "notified_class": null,
-   "scans": 2
-  },
-  {
-   "id": "1976af550313",
-   "title": "Tradition meets style with every step! ✨🤍 . . . . . . . . . . . . . #onammodelllaunch #you",
-   "text": "Tradition meets style with every step! ✨🤍\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#onammodelllaunch #youngmodels #modeling #modeljourney #modelllaunch\nLukmancemodelmanagement, lukmanceonammodelllaunch, lukmanceonammodelllaunch 2026, aspiring models, modeling experience, grooming, transformation\n.  Lukgance\n> ONB@ ODE\n൫.",
-   "urls": [
-    "https://www.instagram.com/p/DfwC7NUSPt7/"
-   ],
-   "sources": [
-    "instagram:lukmanceonammodellaunch"
-   ],
-   "published": "2026-11-15T05:38:33.000Z",
-   "poster": "posters/1976af550313.jpg",
-   "first_seen": "2026-11-16T00:30:43.463185+05:30",
-   "last_seen": "2026-11-17T03:54:55.269589+05:30",
-   "class": "REJECTED",
-   "reason": "No casting/audition signal in text",
-   "info": {},
-   "contact": null,
-   "notified_class": null,
-   "scans": 2
-  },
-  {
-   "id": "499ba247f91e",
-   "title": "A classic traditional look, carried with effortless style! ✨🤍 . . . . . . . . . . . #onamm",
-   "text": "A classic traditional look, carried with effortless style! ✨🤍\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#onammodelllaunch #aspiringmodel #modeling #modeljourney #modelllaunch\nLukmancemodelmanagement, lukmanceonammodelllaunch, lukmanceonammodelllaunch 2026, aspiring models, modeling experience, grooming, transformation\nഴ്‌\n\nmrt’, S",
-   "urls": [
-    "https://www.instagram.com/p/Dfv9M2WyhB2/"
-   ],
-   "sources": [
-    "instagram:lukmanceonammodellaunch"
-   ],
-   "published": "2026-11-15T04:50:48.000Z",
-   "poster": "posters/499ba247f91e.jpg",
-   "first_seen": "2026-11-16T00:30:43.463185+05:30",
-   "last_seen": "2026-11-16T00:30:43.463185+05:30",
-   "class": "REJECTED",
-   "reason": "No casting/audition signal in text",
-   "info": {},
-   "contact": null,
-   "notified_class": null,
-   "scans": 1
-  },
-  {
-   "id": "02f6ebd2126c",
-   "title": "A perfect blend of tradition, style, and confidence! ✨🤍 . . . . . . . . . . . #onammodelll",
-   "text": "A perfect blend of tradition, style, and confidence! ✨🤍\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#onammodelllaunch #traditional #modeling #modeljourney #modelllaunch\nLukmancemodelmanagement, lukmanceonammodelllaunch, lukmanceonammodelllaunch 2026, aspiring models, modeling experience, grooming, transformation",
-   "urls": [
-    "https://www.instagram.com/p/DfwLux_yDtb/"
-   ],
-   "sources": [
-    "instagram:lukmanceonammodellaunch"
-   ],
-   "published": "2026-11-15T06:54:58.000Z",
-   "poster": "posters/02f6ebd2126c.jpg",
-   "first_seen": "2026-11-16T00:30:43.463185+05:30",
-   "last_seen": "2026-11-17T03:54:55.269589+05:30",
-   "class": "REJECTED",
-   "reason": "No casting/audition signal in text",
-   "info": {},
-   "contact": null,
-   "notified_class": null,
-   "scans": 2
   }
  ]
 }
